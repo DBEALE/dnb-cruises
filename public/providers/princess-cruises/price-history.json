@@ -3,7 +3,7 @@
     "id": "princess-cruises",
     "name": "Princess Cruises"
   },
-  "count": 980,
+  "count": 982,
   "history": {
     "princess_CFR07F_ST_20261205": [
       {
@@ -188,6 +188,14 @@
           "inside": 649,
           "balcony": 1453
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 649,
+          "balcony": 999,
+          "suite": 3633
+        }
       }
     ],
     "princess_MLR070_XP_20261205": [
@@ -288,6 +296,14 @@
         "prices": {
           "inside": 399,
           "balcony": 499
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 399,
+          "balcony": 499,
+          "suite": 968
         }
       }
     ],
@@ -584,197 +600,484 @@
         }
       }
     ],
-    "princess_CFR07Q_SU_20270117": [
+    "princess_CFR07Q_SU_20261206": [
       {
-        "at": "2026-07-17T10:33:26.020Z",
+        "at": "2026-09-20T14:06:55.829Z",
         "prices": {
-          "inside": 629,
-          "oceanView": 729,
-          "suite": 1104
+          "inside": 588,
+          "oceanView": 679,
+          "suite": 759
         }
       },
       {
-        "at": "2026-07-22T14:41:18.079Z",
+        "at": "2026-09-24T18:10:42.471Z",
         "prices": {
-          "inside": 604,
-          "oceanView": 704,
-          "suite": 1029
+          "inside": 399,
+          "oceanView": 599,
+          "suite": 759
         }
       },
       {
-        "at": "2026-07-28T08:56:14.534Z",
+        "at": "2026-09-30T20:10:06.419Z",
         "prices": {
-          "inside": 629,
-          "oceanView": 729,
-          "suite": 1104
+          "inside": 507,
+          "oceanView": 541,
+          "suite": 677
         }
       },
       {
-        "at": "2026-07-30T20:26:34.864Z",
+        "at": "2026-09-30T22:08:18.976Z",
         "prices": {
-          "inside": 659,
-          "oceanView": 729,
-          "suite": 1104
+          "inside": 399,
+          "oceanView": 599,
+          "suite": 759
         }
       },
       {
-        "at": "2026-07-30T22:23:18.614Z",
+        "at": "2026-10-08T18:10:19.548Z",
         "prices": {
-          "inside": 659,
-          "oceanView": 729,
-          "suite": 1024
+          "inside": 449,
+          "oceanView": 599,
+          "suite": 759
         }
       },
       {
-        "at": "2026-07-31T06:59:17.691Z",
+        "at": "2026-10-09T08:12:51.929Z",
+        "prices": {
+          "inside": 399,
+          "oceanView": 599,
+          "suite": 759
+        }
+      },
+      {
+        "at": "2026-10-09T16:08:51.604Z",
+        "prices": {
+          "inside": 449,
+          "oceanView": 599,
+          "suite": 759
+        }
+      },
+      {
+        "at": "2026-10-09T20:08:16.889Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 639,
+          "suite": 699
+        }
+      },
+      {
+        "at": "2026-10-09T22:08:08.720Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 639,
+          "suite": 719
+        }
+      },
+      {
+        "at": "2026-10-10T02:19:36.302Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 679,
+          "suite": 719
+        }
+      },
+      {
+        "at": "2026-10-10T08:10:30.141Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 679,
+          "suite": 699
+        }
+      },
+      {
+        "at": "2026-10-10T14:07:55.690Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 679,
+          "suite": 719
+        }
+      },
+      {
+        "at": "2026-10-11T14:07:49.865Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 639,
+          "suite": 699
+        }
+      },
+      {
+        "at": "2026-10-11T16:09:11.009Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 679,
+          "suite": 699
+        }
+      },
+      {
+        "at": "2026-10-12T04:17:56.705Z",
+        "prices": {
+          "inside": 499,
+          "oceanView": 679,
+          "suite": 719
+        }
+      },
+      {
+        "at": "2026-10-12T12:17:04.063Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 724
+        }
+      },
+      {
+        "at": "2026-10-12T16:09:01.553Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-13T06:16:18.558Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-13T14:10:41.284Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-14T20:08:06.497Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-14T22:07:35.962Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 814
+        }
+      },
+      {
+        "at": "2026-10-15T04:09:08.005Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-15T14:08:35.816Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-15T16:08:36.930Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-15T18:10:16.661Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-15T22:07:20.107Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-16T08:10:42.063Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 814
+        }
+      },
+      {
+        "at": "2026-10-16T14:08:13.473Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-16T20:07:14.561Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-18T04:08:40.439Z",
+        "prices": {
+          "inside": 800,
+          "oceanView": 882,
+          "suite": 1252
+        }
+      },
+      {
+        "at": "2026-10-18T06:11:48.447Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-18T14:06:50.786Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-19T18:10:16.953Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-20T02:10:10.515Z",
+        "prices": {
+          "inside": 584,
+          "oceanView": 684,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-20T14:08:14.234Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 704
+        }
+      },
+      {
+        "at": "2026-10-23T04:09:09.297Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 855,
+          "oceanView": 882,
+          "suite": 1252
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 644,
+          "suite": 914
+        }
+      },
+      {
+        "at": "2026-10-23T14:08:28.422Z",
         "prices": {
           "inside": 634,
-          "oceanView": 704,
-          "suite": 974
+          "oceanView": 654,
+          "suite": 764
         }
       },
       {
-        "at": "2026-07-31T14:48:55.841Z",
+        "at": "2026-10-23T16:09:35.631Z",
         "prices": {
-          "inside": 594,
-          "oceanView": 704,
-          "suite": 974
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 694
         }
       },
       {
-        "at": "2026-08-04T08:57:15.657Z",
+        "at": "2026-10-24T22:07:00.602Z",
         "prices": {
-          "inside": 619,
+          "inside": 571,
+          "oceanView": 588,
+          "suite": 622
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-10-26T18:20:28.212Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 764
+        }
+      },
+      {
+        "at": "2026-10-27T14:11:56.248Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-10-27T22:05:32.932Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 684,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-10-28T14:06:11.875Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-10-28T20:06:52.570Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 654,
+          "suite": 764
+        }
+      },
+      {
+        "at": "2026-10-29T00:15:58.466Z",
+        "prices": {
+          "inside": 634,
+          "oceanView": 684,
+          "suite": 764
+        }
+      },
+      {
+        "at": "2026-11-06T11:22:33.210Z",
+        "prices": {
+          "inside": 614,
+          "oceanView": 654,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-11-06T16:05:35.929Z",
+        "prices": {
+          "inside": 614,
+          "oceanView": 644,
+          "suite": 694
+        }
+      },
+      {
+        "at": "2026-11-10T00:12:42.853Z",
+        "prices": {
+          "inside": 649,
+          "oceanView": 699,
+          "suite": 729
+        }
+      },
+      {
+        "at": "2026-11-13T00:13:04.468Z",
+        "prices": {
+          "inside": 649,
+          "oceanView": 699,
+          "suite": 759
+        }
+      },
+      {
+        "at": "2026-11-13T10:05:21.787Z",
+        "prices": {
+          "inside": 649,
+          "oceanView": 699,
+          "suite": 729
+        }
+      },
+      {
+        "at": "2026-11-13T16:05:43.036Z",
+        "prices": {
+          "inside": 649,
+          "oceanView": 699,
+          "suite": 759
+        }
+      },
+      {
+        "at": "2026-11-14T20:04:48.538Z",
+        "prices": {
+          "inside": 649,
+          "oceanView": 699,
+          "suite": 729
+        }
+      },
+      {
+        "at": "2026-11-17T16:06:36.031Z",
+        "prices": {
+          "inside": 679,
           "oceanView": 729,
-          "suite": 1024
+          "suite": 759
         }
       },
       {
-        "at": "2026-08-05T18:32:39.315Z",
+        "at": "2026-11-19T22:08:49.036Z",
         "prices": {
-          "inside": 619,
-          "oceanView": 729,
-          "suite": 1144
+          "inside": 629,
+          "oceanView": 709,
+          "suite": 759
         }
       },
       {
-        "at": "2026-08-06T14:47:47.398Z",
+        "at": "2026-11-28T17:55:16.994Z",
         "prices": {
-          "inside": 619,
-          "oceanView": 729,
-          "suite": 1024
+          "inside": 629,
+          "oceanView": 709,
+          "suite": 789
         }
       },
       {
-        "at": "2026-08-07T08:24:20.549Z",
+        "at": "2026-11-29T22:26:32.548Z",
         "prices": {
-          "inside": 569,
-          "oceanView": 679,
-          "suite": 949
+          "inside": 629,
+          "oceanView": 709,
+          "suite": 829
         }
       },
       {
-        "at": "2026-08-07T18:16:26.016Z",
-        "prices": {
-          "inside": 609,
-          "oceanView": 679,
-          "suite": 949
-        }
-      },
-      {
-        "at": "2026-08-09T14:13:15.219Z",
-        "prices": {
-          "inside": 569,
-          "oceanView": 679,
-          "suite": 949
-        }
-      },
-      {
-        "at": "2026-08-11T20:14:38.398Z",
+        "at": "2026-12-04T16:36:53.634Z",
         "prices": {
           "inside": 599,
-          "oceanView": 719,
-          "suite": 949
-        }
-      },
-      {
-        "at": "2026-08-14T00:21:30.864Z",
-        "prices": {
-          "inside": 599,
-          "oceanView": 719,
-          "suite": 1069
-        }
-      },
-      {
-        "at": "2026-08-14T14:23:18.604Z",
-        "prices": {
-          "inside": 599,
-          "oceanView": 719,
-          "suite": 949
-        }
-      },
-      {
-        "at": "2026-08-22T18:04:40.701Z",
-        "prices": {
-          "inside": 619,
-          "oceanView": 719,
-          "suite": 989
-        }
-      },
-      {
-        "at": "2026-08-27T23:08:02.946Z",
-        "prices": {
-          "inside": 669,
-          "oceanView": 769,
-          "suite": 1064
-        }
-      },
-      {
-        "at": "2026-08-28T11:49:32.627Z",
-        "prices": {
-          "inside": 644,
-          "oceanView": 744,
-          "suite": 1014
-        }
-      },
-      {
-        "at": "2026-09-03T16:09:06.270Z",
-        "prices": {
-          "inside": 669,
-          "oceanView": 769,
-          "suite": 1064
-        }
-      },
-      {
-        "at": "2026-09-07T08:12:23.061Z",
-        "prices": {
-          "inside": 699,
-          "oceanView": 819,
-          "suite": 1124
-        }
-      },
-      {
-        "at": "2026-11-28T23:15:24.840Z",
-        "prices": {
-          "inside": 809,
-          "oceanView": 899,
-          "suite": 1199
-        }
-      },
-      {
-        "at": "2026-11-30T18:07:54.105Z",
-        "prices": {
-          "inside": 819,
-          "oceanView": 899,
-          "suite": 1199
-        }
-      },
-      {
-        "at": "2026-12-03T09:43:48.173Z",
-        "prices": {
-          "inside": 819,
-          "oceanView": 959,
-          "suite": 1159
+          "oceanView": 709
         }
       }
     ],
@@ -1185,6 +1488,14 @@
           "balcony": 2876,
           "suite": 2762
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2372,
+          "balcony": 2876,
+          "suite": 2522
+        }
       }
     ],
     "princess_CPR06E_YP_20261207": [
@@ -1385,6 +1696,14 @@
         "prices": {
           "inside": 730,
           "suite": 1000
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 730,
+          "balcony": 840,
+          "suite": 1900
         }
       }
     ],
@@ -1887,21 +2206,477 @@
         }
       }
     ],
-    "princess_CFR07M_ST_20270123": [
+    "princess_CFR07M_ST_20261212": [
       {
-        "at": "2026-11-30T18:07:54.105Z",
+        "at": "2026-09-05T16:07:32.624Z",
         "prices": {
-          "inside": 1029,
-          "oceanView": 1099,
-          "suite": 1339
+          "inside": 589,
+          "oceanView": 689,
+          "suite": 804
         }
       },
       {
-        "at": "2026-12-01T09:13:09.961Z",
+        "at": "2026-09-06T22:06:47.060Z",
         "prices": {
-          "inside": 1029,
-          "oceanView": 1149,
-          "suite": 1339
+          "inside": 629,
+          "oceanView": 689,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-07T14:08:39.305Z",
+        "prices": {
+          "inside": 589,
+          "oceanView": 689,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-09T02:11:24.025Z",
+        "prices": {
+          "inside": 589,
+          "oceanView": 729,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-09T06:13:31.381Z",
+        "prices": {
+          "inside": 629,
+          "oceanView": 729,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-09T08:11:03.893Z",
+        "prices": {
+          "inside": 629,
+          "oceanView": 689,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-09T14:08:06.429Z",
+        "prices": {
+          "inside": 589,
+          "oceanView": 689,
+          "suite": 804
+        }
+      },
+      {
+        "at": "2026-09-13T00:23:28.305Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-09-15T20:08:21.591Z",
+        "prices": {
+          "inside": 875,
+          "oceanView": 1012,
+          "suite": 1204
+        }
+      },
+      {
+        "at": "2026-09-15T22:07:31.105Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-09-19T08:09:50.837Z",
+        "prices": {
+          "inside": 575,
+          "oceanView": 660,
+          "suite": 779
+        }
+      },
+      {
+        "at": "2026-09-21T18:10:20.433Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-09-29T14:08:27.237Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-09-30T14:10:52.463Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-10-01T18:13:53.583Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 739,
+          "suite": 879
+        }
+      },
+      {
+        "at": "2026-10-01T20:13:13.188Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-02T16:08:42.100Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-03T18:38:54.370Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 819,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-04T17:24:16.596Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-05T00:25:02.388Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-05T18:11:02.406Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-09T14:09:27.821Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-09T16:08:51.604Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-11T00:25:45.556Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 819,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-11T14:07:49.865Z",
+        "prices": {
+          "inside": 679,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-13T16:09:43.673Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 779,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-14T02:10:09.947Z",
+        "prices": {
+          "inside": 599,
+          "oceanView": 829,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-14T20:08:06.497Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 829,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-14T22:07:35.962Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-15T08:10:39.734Z",
+        "prices": {
+          "inside": 599,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-15T14:08:35.816Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 829,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-18T04:08:40.439Z",
+        "prices": {
+          "inside": 876,
+          "oceanView": 1135,
+          "suite": 1272
+        }
+      },
+      {
+        "at": "2026-10-18T06:11:48.447Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 829,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-20T00:20:04.929Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 829,
+          "suite": 1009
+        }
+      },
+      {
+        "at": "2026-10-20T14:08:14.234Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-22T20:08:50.409Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 1009
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 876,
+          "oceanView": 1190,
+          "suite": 1382
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 1009
+        }
+      },
+      {
+        "at": "2026-10-23T16:09:35.631Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-24T22:07:00.602Z",
+        "prices": {
+          "inside": 575,
+          "oceanView": 769,
+          "suite": 821
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-25T20:06:53.560Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 1009
+        }
+      },
+      {
+        "at": "2026-10-26T13:43:26.866Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-10-28T06:10:20.034Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 1009
+        }
+      },
+      {
+        "at": "2026-10-28T18:07:48.814Z",
+        "prices": {
+          "inside": 639,
+          "oceanView": 869,
+          "suite": 929
+        }
+      },
+      {
+        "at": "2026-11-02T12:08:35.505Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-07T00:11:52.352Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 1014
+        }
+      },
+      {
+        "at": "2026-11-08T16:05:08.095Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-09T04:06:26.204Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 1014
+        }
+      },
+      {
+        "at": "2026-11-09T16:05:40.685Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-10T20:05:16.234Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 1014
+        }
+      },
+      {
+        "at": "2026-11-11T18:06:01.235Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-12T16:05:51.648Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 1014
+        }
+      },
+      {
+        "at": "2026-11-13T22:04:11.872Z",
+        "prices": {
+          "inside": 564,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-15T16:05:11.784Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 934
+        }
+      },
+      {
+        "at": "2026-11-16T14:15:33.917Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 874,
+          "suite": 1014
+        }
+      },
+      {
+        "at": "2026-11-29T14:55:28.272Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 874,
+          "suite": 1284
+        }
+      },
+      {
+        "at": "2026-11-29T22:26:32.548Z",
+        "prices": {
+          "inside": 624,
+          "oceanView": 874,
+          "suite": 1154
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 604,
+          "oceanView": 834,
+          "suite": 934
         }
       }
     ],
@@ -2532,6 +3307,394 @@
           "oceanView": 1709,
           "balcony": 2099,
           "suite": 3199
+        }
+      }
+    ],
+    "princess_CFR10F_EX_20261217": [
+      {
+        "at": "2026-09-05T16:07:32.624Z",
+        "prices": {
+          "inside": 1085,
+          "balcony": 1325,
+          "suite": 2100
+        }
+      },
+      {
+        "at": "2026-09-15T20:08:21.591Z",
+        "prices": {
+          "inside": 1486,
+          "balcony": 1815,
+          "suite": 2877
+        }
+      },
+      {
+        "at": "2026-09-15T22:07:31.105Z",
+        "prices": {
+          "inside": 1085,
+          "balcony": 1325,
+          "suite": 2100
+        }
+      },
+      {
+        "at": "2026-09-18T00:20:51.595Z",
+        "prices": {
+          "inside": 1160,
+          "balcony": 1450,
+          "suite": 2250
+        }
+      },
+      {
+        "at": "2026-09-19T08:09:50.837Z",
+        "prices": {
+          "inside": 1026,
+          "balcony": 1273,
+          "suite": 1953
+        }
+      },
+      {
+        "at": "2026-09-19T10:07:11.996Z",
+        "prices": {
+          "inside": 1160,
+          "balcony": 1450,
+          "suite": 2250
+        }
+      },
+      {
+        "at": "2026-09-28T14:09:25.817Z",
+        "prices": {
+          "inside": 1120,
+          "balcony": 1330,
+          "suite": 2060
+        }
+      },
+      {
+        "at": "2026-09-30T20:10:06.419Z",
+        "prices": {
+          "inside": 992,
+          "balcony": 1171,
+          "suite": 1791
+        }
+      },
+      {
+        "at": "2026-09-30T22:08:18.976Z",
+        "prices": {
+          "inside": 1120,
+          "balcony": 1330,
+          "suite": 2060
+        }
+      },
+      {
+        "at": "2026-10-01T16:09:03.801Z",
+        "prices": {
+          "inside": 1120,
+          "balcony": 1400,
+          "suite": 2200
+        }
+      },
+      {
+        "at": "2026-10-01T22:07:50.282Z",
+        "prices": {
+          "inside": 1120,
+          "balcony": 1400,
+          "suite": 2060
+        }
+      },
+      {
+        "at": "2026-10-08T14:09:22.851Z",
+        "prices": {
+          "inside": 1149,
+          "balcony": 1339,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-10-15T18:10:16.661Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1419,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-10-16T20:07:14.561Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1379,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-10-16T22:07:14.275Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-18T04:08:40.439Z",
+        "prices": {
+          "inside": 1615,
+          "balcony": 1780,
+          "suite": 2465
+        }
+      },
+      {
+        "at": "2026-10-18T06:11:48.447Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-21T18:10:14.255Z",
+        "prices": {
+          "inside": 1199,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-22T08:10:56.468Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 1615,
+          "balcony": 1780,
+          "suite": 2465
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-24T22:07:00.602Z",
+        "prices": {
+          "inside": 1043,
+          "balcony": 1213,
+          "suite": 1850
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-10-31T06:07:25.529Z",
+        "prices": {
+          "inside": 1199,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-01T16:05:20.886Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-02T16:06:06.680Z",
+        "prices": {
+          "inside": 1199,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-06T11:22:33.210Z",
+        "prices": {
+          "inside": 1179,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-06T22:05:15.818Z",
+        "prices": {
+          "inside": 1179,
+          "oceanView": 1379,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-10T16:06:26.931Z",
+        "prices": {
+          "inside": 1199,
+          "oceanView": 1379,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-10T20:05:16.234Z",
+        "prices": {
+          "inside": 1179,
+          "oceanView": 1379,
+          "balcony": 1299,
+          "suite": 1799
+        }
+      },
+      {
+        "at": "2026-11-11T18:06:01.235Z",
+        "prices": {
+          "inside": 1249,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-11T20:05:33.174Z",
+        "prices": {
+          "inside": 1249,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2229
+        }
+      },
+      {
+        "at": "2026-11-12T02:07:25.121Z",
+        "prices": {
+          "inside": 1249,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-12T16:05:51.648Z",
+        "prices": {
+          "inside": 1199,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-13T16:05:43.036Z",
+        "prices": {
+          "inside": 1249,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-15T16:05:11.784Z",
+        "prices": {
+          "inside": 1199,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-16T20:05:38.642Z",
+        "prices": {
+          "inside": 1199,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-16T22:05:06.492Z",
+        "prices": {
+          "inside": 1199,
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-20T14:46:52.092Z",
+        "prices": {
+          "oceanView": 1399,
+          "balcony": 1399,
+          "suite": 2129
+        }
+      },
+      {
+        "at": "2026-11-20T22:28:42.140Z",
+        "prices": {
+          "inside": 1249,
+          "oceanView": 1399,
+          "balcony": 1489,
+          "suite": 1899
+        }
+      },
+      {
+        "at": "2026-11-26T03:54:56.062Z",
+        "prices": {
+          "balcony": 1489,
+          "suite": 1899
+        }
+      },
+      {
+        "at": "2026-11-28T00:58:15.566Z",
+        "prices": {
+          "balcony": 1489,
+          "suite": 1989
+        }
+      },
+      {
+        "at": "2026-11-28T23:15:24.840Z",
+        "prices": {
+          "balcony": 1489,
+          "suite": 1999
+        }
+      },
+      {
+        "at": "2026-11-29T22:26:32.548Z",
+        "prices": {
+          "balcony": 1489,
+          "suite": 2099
+        }
+      },
+      {
+        "at": "2026-11-30T05:48:02.209Z",
+        "prices": {
+          "balcony": 1489,
+          "suite": 2199
+        }
+      },
+      {
+        "at": "2026-12-02T07:29:29.971Z",
+        "prices": {
+          "inside": 1349,
+          "suite": 2199
+        }
+      },
+      {
+        "at": "2026-12-03T09:43:48.173Z",
+        "prices": {
+          "inside": 899,
+          "suite": 1709
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "suite": 3499
         }
       }
     ],
@@ -4739,6 +5902,14 @@
           "inside": 1679,
           "suite": 7269
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1679,
+          "oceanView": 1899,
+          "suite": 7269
+        }
       }
     ],
     "princess_OSR14D_SA_20270206": [
@@ -6720,13 +7891,6 @@
     ],
     "princess_CPR08F_YP_20261227": [
       {
-        "at": "2026-09-28T20:08:18.500Z",
-        "prices": {
-          "inside": 1422,
-          "suite": 1745
-        }
-      },
-      {
         "at": "2026-09-30T08:12:17.089Z",
         "prices": {
           "inside": 1422,
@@ -7196,6 +8360,13 @@
       {
         "at": "2026-12-04T07:03:18.793Z",
         "prices": {
+          "suite": 3462
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1402,
           "suite": 3462
         }
       }
@@ -9352,291 +10523,6 @@
         }
       }
     ],
-    "princess_OST14B_SA_20270109": [
-      {
-        "at": "2026-09-05T16:07:32.624Z",
-        "prices": {
-          "inside": 2474,
-          "oceanView": 3079
-        }
-      },
-      {
-        "at": "2026-09-06T06:12:00.885Z",
-        "prices": {
-          "inside": 2520,
-          "oceanView": 3079
-        }
-      },
-      {
-        "at": "2026-09-06T08:09:19.313Z",
-        "prices": {
-          "inside": 2520,
-          "oceanView": 3079,
-          "suite": 5209
-        }
-      },
-      {
-        "at": "2026-09-07T00:23:07.632Z",
-        "prices": {
-          "inside": 2474,
-          "oceanView": 3079,
-          "suite": 5209
-        }
-      },
-      {
-        "at": "2026-09-07T16:21:31.111Z",
-        "prices": {
-          "inside": 2474,
-          "oceanView": 3079
-        }
-      },
-      {
-        "at": "2026-09-07T20:07:35.322Z",
-        "prices": {
-          "inside": 2520,
-          "oceanView": 3079
-        }
-      },
-      {
-        "at": "2026-09-08T08:11:26.606Z",
-        "prices": {
-          "inside": 2520,
-          "oceanView": 3079,
-          "suite": 4755
-        }
-      },
-      {
-        "at": "2026-09-08T16:09:07.655Z",
-        "prices": {
-          "inside": 2520,
-          "oceanView": 3079,
-          "suite": 5489
-        }
-      },
-      {
-        "at": "2026-09-08T20:10:32.023Z",
-        "prices": {
-          "inside": 2589,
-          "oceanView": 3079,
-          "suite": 5489
-        }
-      },
-      {
-        "at": "2026-09-09T00:21:29.437Z",
-        "prices": {
-          "inside": 2359,
-          "oceanView": 3079,
-          "suite": 5489
-        }
-      },
-      {
-        "at": "2026-09-10T22:07:01.943Z",
-        "prices": {
-          "inside": 2359,
-          "oceanView": 3079,
-          "suite": 4529
-        }
-      },
-      {
-        "at": "2026-09-11T08:10:55.287Z",
-        "prices": {
-          "inside": 2574,
-          "oceanView": 3179,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-11T16:08:23.411Z",
-        "prices": {
-          "inside": 2574,
-          "oceanView": 3179,
-          "suite": 5689
-        }
-      },
-      {
-        "at": "2026-09-11T22:07:20.635Z",
-        "prices": {
-          "inside": 2574,
-          "oceanView": 3179,
-          "balcony": 3970,
-          "suite": 5689
-        }
-      },
-      {
-        "at": "2026-09-12T02:11:10.973Z",
-        "prices": {
-          "inside": 2574,
-          "oceanView": 3179,
-          "balcony": 3970,
-          "suite": 4955
-        }
-      },
-      {
-        "at": "2026-09-12T04:08:51.105Z",
-        "prices": {
-          "inside": 2574,
-          "oceanView": 3179,
-          "balcony": 3707,
-          "suite": 4955
-        }
-      },
-      {
-        "at": "2026-09-13T08:10:04.039Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "balcony": 3707,
-          "suite": 4955
-        }
-      },
-      {
-        "at": "2026-09-13T20:07:21.810Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "balcony": 3707,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-15T08:11:31.034Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "balcony": 3619,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-15T20:08:21.591Z",
-        "prices": {
-          "inside": 3368,
-          "oceanView": 4356,
-          "balcony": 4958,
-          "suite": 6479
-        }
-      },
-      {
-        "at": "2026-09-15T22:07:31.105Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "balcony": 3619,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-19T08:09:50.837Z",
-        "prices": {
-          "inside": 2359,
-          "oceanView": 3079,
-          "balcony": 3469,
-          "suite": 4529
-        }
-      },
-      {
-        "at": "2026-09-19T10:07:11.996Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "balcony": 3619,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-28T04:10:38.581Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179
-        }
-      },
-      {
-        "at": "2026-09-28T16:09:29.988Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179,
-          "suite": 4729
-        }
-      },
-      {
-        "at": "2026-09-29T00:23:25.283Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179
-        }
-      },
-      {
-        "at": "2026-09-30T20:10:06.419Z",
-        "prices": {
-          "inside": 2359,
-          "oceanView": 3079
-        }
-      },
-      {
-        "at": "2026-09-30T22:08:18.976Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179
-        }
-      },
-      {
-        "at": "2026-10-07T02:20:31.967Z",
-        "prices": {
-          "inside": 2689,
-          "oceanView": 3179
-        }
-      },
-      {
-        "at": "2026-10-07T08:11:53.641Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 3179
-        }
-      },
-      {
-        "at": "2026-10-22T08:10:56.468Z",
-        "prices": {
-          "inside": 2459
-        }
-      },
-      {
-        "at": "2026-10-23T06:13:28.418Z",
-        "prices": {
-          "inside": 3368
-        }
-      },
-      {
-        "at": "2026-10-23T08:10:28.896Z",
-        "prices": {
-          "inside": 2459
-        }
-      },
-      {
-        "at": "2026-10-28T08:08:46.657Z",
-        "prices": {
-          "inside": 2689
-        }
-      },
-      {
-        "at": "2026-11-08T10:04:54.718Z",
-        "prices": {
-          "inside": 2459
-        }
-      },
-      {
-        "at": "2026-11-27T06:20:35.862Z",
-        "prices": {
-          "inside": 2459,
-          "oceanView": 2877
-        }
-      },
-      {
-        "at": "2026-11-27T17:47:44.316Z",
-        "prices": {
-          "inside": 2459
-        }
-      }
-    ],
     "princess_CSR07F_EP_20280130": [
       {
         "at": "2026-11-23T17:11:33.514Z",
@@ -11717,173 +12603,58 @@
         }
       }
     ],
-    "princess_CER14A_GP_20270117": [
+    "princess_CER14A_GP_20270220": [
       {
-        "at": "2026-08-03T16:48:34.964Z",
+        "at": "2026-10-11T14:07:49.865Z",
         "prices": {
-          "inside": 1074,
-          "balcony": 2049,
-          "suite": 2774
+          "inside": 1259,
+          "balcony": 2100,
+          "suite": 2473
         }
       },
       {
-        "at": "2026-08-07T08:24:20.549Z",
+        "at": "2026-10-14T20:08:06.497Z",
         "prices": {
-          "inside": 1049,
-          "balcony": 1899,
-          "suite": 2599
+          "inside": 1259,
+          "balcony": 2075,
+          "suite": 2294
         }
       },
       {
-        "at": "2026-08-10T18:17:05.102Z",
+        "at": "2026-10-15T04:09:08.005Z",
         "prices": {
-          "inside": 1029,
-          "balcony": 1749,
-          "suite": 2399
+          "inside": 1259,
+          "balcony": 2075
         }
       },
       {
-        "at": "2026-08-12T20:14:10.820Z",
+        "at": "2026-10-15T14:08:35.816Z",
         "prices": {
-          "inside": 1029,
-          "balcony": 1599,
-          "suite": 2199
+          "inside": 1259,
+          "balcony": 2075,
+          "suite": 2294
         }
       },
       {
-        "at": "2026-08-24T22:06:10.210Z",
+        "at": "2026-10-16T02:10:47.902Z",
         "prices": {
-          "inside": 1074,
-          "balcony": 1349,
-          "suite": 1849
+          "inside": 1259,
+          "balcony": 2075,
+          "suite": 2394
         }
       },
       {
-        "at": "2026-10-09T20:08:16.889Z",
+        "at": "2026-10-19T14:08:43.103Z",
         "prices": {
-          "inside": 1299,
-          "balcony": 1851,
-          "suite": 2249
+          "inside": 1259,
+          "balcony": 2075
         }
       },
       {
-        "at": "2026-10-16T14:08:13.473Z",
+        "at": "2026-12-04T16:36:53.634Z",
         "prices": {
-          "inside": 1299,
-          "balcony": 1851,
-          "suite": 2149
-        }
-      },
-      {
-        "at": "2026-10-18T04:08:40.439Z",
-        "prices": {
-          "inside": 1780,
-          "balcony": 2536,
-          "suite": 2944
-        }
-      },
-      {
-        "at": "2026-10-18T06:11:48.447Z",
-        "prices": {
-          "inside": 1299,
-          "balcony": 1851,
-          "suite": 2149
-        }
-      },
-      {
-        "at": "2026-10-23T06:13:28.418Z",
-        "prices": {
-          "inside": 1780,
-          "balcony": 2536,
-          "suite": 2944
-        }
-      },
-      {
-        "at": "2026-10-23T08:10:28.896Z",
-        "prices": {
-          "inside": 1299,
-          "balcony": 1851,
-          "suite": 2149
-        }
-      },
-      {
-        "at": "2026-10-26T13:43:26.866Z",
-        "prices": {
-          "inside": 1299,
-          "balcony": 1955,
-          "suite": 2149
-        }
-      },
-      {
-        "at": "2026-10-26T14:56:46.385Z",
-        "prices": {
-          "inside": 1299,
-          "balcony": 1955,
-          "suite": 2255
-        }
-      },
-      {
-        "at": "2026-10-26T18:20:28.212Z",
-        "prices": {
-          "inside": 1299,
-          "suite": 2021
-        }
-      },
-      {
-        "at": "2026-10-28T08:08:46.657Z",
-        "prices": {
-          "inside": 1299,
-          "balcony": 1955,
-          "suite": 2255
-        }
-      },
-      {
-        "at": "2026-10-28T18:07:48.814Z",
-        "prices": {
-          "inside": 1299,
-          "suite": 2021
-        }
-      },
-      {
-        "at": "2026-10-30T06:10:11.712Z",
-        "prices": {
-          "inside": 1373,
-          "suite": 2021
-        }
-      },
-      {
-        "at": "2026-11-22T23:07:44.220Z",
-        "prices": {
-          "inside": 1430,
-          "suite": 2021
-        }
-      },
-      {
-        "at": "2026-11-23T17:11:33.514Z",
-        "prices": {
-          "inside": 1430,
-          "balcony": 1929
-        }
-      },
-      {
-        "at": "2026-11-26T03:54:56.062Z",
-        "prices": {
-          "inside": 1373,
-          "balcony": 1929
-        }
-      },
-      {
-        "at": "2026-12-01T09:13:09.961Z",
-        "prices": {
-          "inside": 1373,
-          "suite": 2021
-        }
-      },
-      {
-        "at": "2026-12-02T07:29:29.971Z",
-        "prices": {
-          "inside": 1430,
-          "suite": 2021
+          "inside": 1451,
+          "balcony": 2250
         }
       }
     ],
@@ -13425,6 +14196,13 @@
         "prices": {
           "inside": 609
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 609,
+          "suite": 1799
+        }
       }
     ],
     "princess_CES14A_GP_20270131": [
@@ -14148,6 +14926,13 @@
         "prices": {
           "inside": 1099,
           "balcony": 5849,
+          "suite": 7899
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1099,
           "suite": 7899
         }
       }
@@ -16124,16 +16909,17 @@
           "balcony": 1637,
           "suite": 2247
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1301,
+          "balcony": 1777,
+          "suite": 2247
+        }
       }
     ],
     "princess_FBS36A_MJ_20270209": [
-      {
-        "at": "2026-10-02T14:09:03.514Z",
-        "prices": {
-          "inside": 4296,
-          "suite": 5984
-        }
-      },
       {
         "at": "2026-10-04T08:02:08.362Z",
         "prices": {
@@ -16600,6 +17386,13 @@
         "prices": {
           "balcony": 4349,
           "suite": 5781
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "balcony": 4349,
+          "suite": 6357
         }
       }
     ],
@@ -18858,6 +19651,14 @@
           "balcony": 1699,
           "suite": 2099
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1199,
+          "balcony": 1759,
+          "suite": 2099
+        }
       }
     ],
     "princess_CFR07B_ST_20270227": [
@@ -19059,6 +19860,379 @@
           "inside": 679,
           "oceanView": 769,
           "suite": 839
+        }
+      }
+    ],
+    "princess_OSS32B_CO_20270227": [
+      {
+        "at": "2026-09-05T16:07:32.624Z",
+        "prices": {
+          "inside": 5325,
+          "oceanView": 5458,
+          "suite": 8723
+        }
+      },
+      {
+        "at": "2026-09-08T08:11:26.606Z",
+        "prices": {
+          "inside": 5457,
+          "oceanView": 5458,
+          "suite": 8723
+        }
+      },
+      {
+        "at": "2026-09-10T16:07:55.553Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5483,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-12T10:07:05.176Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5449,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-12T20:07:06.693Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5449,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-15T20:08:21.591Z",
+        "prices": {
+          "inside": 7329,
+          "oceanView": 7464,
+          "suite": 12362
+        }
+      },
+      {
+        "at": "2026-09-15T22:07:31.105Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5449,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-16T04:09:17.263Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-16T18:09:22.486Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6612,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-18T08:10:34.161Z",
+        "prices": {
+          "inside": 5300,
+          "oceanView": 5771,
+          "balcony": 6537,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-09-19T08:09:50.837Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6612,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-19T10:07:11.996Z",
+        "prices": {
+          "inside": 5300,
+          "oceanView": 5771,
+          "balcony": 6537,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-09-20T06:12:02.755Z",
+        "prices": {
+          "inside": 5300,
+          "oceanView": 5916,
+          "balcony": 6537,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-09-22T00:21:13.109Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5966,
+          "balcony": 6612,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-23T16:09:29.037Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6353,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-25T08:11:23.124Z",
+        "prices": {
+          "inside": 5250,
+          "oceanView": 5721,
+          "balcony": 6203,
+          "suite": 8823
+        }
+      },
+      {
+        "at": "2026-09-30T20:10:06.419Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6353,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-09-30T22:08:18.976Z",
+        "prices": {
+          "inside": 5250,
+          "oceanView": 5721,
+          "balcony": 6203,
+          "suite": 8823
+        }
+      },
+      {
+        "at": "2026-10-02T00:23:28.661Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6353,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-10-13T08:16:11.272Z",
+        "prices": {
+          "inside": 5350,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-15T08:10:39.734Z",
+        "prices": {
+          "inside": 5482,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-18T20:07:13.061Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-19T06:17:28.527Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5821,
+          "balcony": 6562,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-22T18:09:38.978Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 6909,
+          "oceanView": 7974,
+          "balcony": 8635,
+          "suite": 12225
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-24T22:07:00.602Z",
+        "prices": {
+          "inside": 5053,
+          "oceanView": 5821,
+          "balcony": 6353,
+          "suite": 9023
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5821,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-25T16:07:23.502Z",
+        "prices": {
+          "inside": 5043,
+          "oceanView": 5966,
+          "balcony": 6303,
+          "suite": 8923
+        }
+      },
+      {
+        "at": "2026-10-30T08:08:13.644Z",
+        "prices": {
+          "inside": 5193,
+          "oceanView": 6116,
+          "balcony": 6603,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-02T04:06:27.079Z",
+        "prices": {
+          "inside": 5193,
+          "oceanView": 5440,
+          "balcony": 6603,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-02T22:05:29.766Z",
+        "prices": {
+          "oceanView": 5599,
+          "balcony": 6603,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-06T11:22:33.210Z",
+        "prices": {
+          "oceanView": 5971,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-08T10:04:54.718Z",
+        "prices": {
+          "oceanView": 5633,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-12T14:05:46.122Z",
+        "prices": {
+          "oceanView": 5971,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-16T02:08:21.076Z",
+        "prices": {
+          "oceanView": 5971,
+          "balcony": 7255,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-17T10:05:32.344Z",
+        "prices": {
+          "oceanView": 5971,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-18T02:07:42.021Z",
+        "prices": {
+          "oceanView": 6261,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-20T14:46:52.092Z",
+        "prices": {
+          "oceanView": 6261,
+          "balcony": 7255,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-26T03:54:56.062Z",
+        "prices": {
+          "oceanView": 6261,
+          "balcony": 7572,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-11-27T17:47:44.316Z",
+        "prices": {
+          "oceanView": 6261,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-12-01T09:13:09.961Z",
+        "prices": {
+          "oceanView": 6357,
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-12-03T09:43:48.173Z",
+        "prices": {
+          "balcony": 6894,
+          "suite": 9323
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "suite": 21283
         }
       }
     ],
@@ -19675,15 +20849,6 @@
     ],
     "princess_ZBR07C_AP_20270301": [
       {
-        "at": "2026-09-19T10:07:11.996Z",
-        "prices": {
-          "inside": 836,
-          "oceanView": 1046,
-          "balcony": 1456,
-          "suite": 1631
-        }
-      },
-      {
         "at": "2026-09-22T00:21:13.109Z",
         "prices": {
           "inside": 846,
@@ -20185,6 +21350,13 @@
         "at": "2026-12-04T07:03:18.793Z",
         "prices": {
           "inside": 926
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 926,
+          "suite": 1890
         }
       }
     ],
@@ -21124,185 +22296,113 @@
         }
       }
     ],
-    "princess_TLF16D_IP_20270403": [
+    "princess_TLF16D_IP_20271013": [
       {
-        "at": "2026-07-17T10:33:26.020Z",
+        "at": "2026-10-15T16:08:36.930Z",
         "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2029,
-          "suite": 2989
+          "inside": 1539,
+          "oceanView": 1729,
+          "balcony": 2444,
+          "suite": 2944
         }
       },
       {
-        "at": "2026-07-22T08:53:35.551Z",
+        "at": "2026-10-23T06:13:28.418Z",
         "prices": {
-          "inside": 1374,
-          "oceanView": 1544,
-          "balcony": 1879,
-          "suite": 2789
+          "inside": 2109,
+          "oceanView": 2369,
+          "balcony": 3348,
+          "suite": 4032
         }
       },
       {
-        "at": "2026-07-27T18:32:46.118Z",
+        "at": "2026-10-24T22:07:00.602Z",
         "prices": {
-          "inside": 1374,
-          "oceanView": 1544,
-          "balcony": 2049,
-          "suite": 3079
-        }
-      },
-      {
-        "at": "2026-07-28T08:56:14.534Z",
-        "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2199,
-          "suite": 3279
-        }
-      },
-      {
-        "at": "2026-07-31T06:59:17.691Z",
-        "prices": {
-          "inside": 1324,
-          "oceanView": 1494,
-          "balcony": 2099,
-          "suite": 3154
-        }
-      },
-      {
-        "at": "2026-08-02T03:03:54.018Z",
-        "prices": {
-          "inside": 1324,
-          "oceanView": 1494,
-          "balcony": 2199,
-          "suite": 3154
-        }
-      },
-      {
-        "at": "2026-08-02T08:48:28.553Z",
-        "prices": {
-          "inside": 1324,
-          "oceanView": 1494,
-          "balcony": 2099,
-          "suite": 3154
-        }
-      },
-      {
-        "at": "2026-08-04T08:57:15.657Z",
-        "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2199,
-          "suite": 3279
-        }
-      },
-      {
-        "at": "2026-08-04T16:37:38.207Z",
-        "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
+          "inside": 1489,
+          "oceanView": 1709,
           "balcony": 2299,
-          "suite": 3279
+          "suite": 2949
         }
       },
       {
-        "at": "2026-08-06T08:57:02.083Z",
+        "at": "2026-10-27T08:20:00.140Z",
         "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2199,
-          "suite": 3279
+          "inside": 1489,
+          "oceanView": 1709,
+          "balcony": 2274,
+          "suite": 2924
         }
       },
       {
-        "at": "2026-08-07T00:01:05.576Z",
+        "at": "2026-10-27T16:07:34.169Z",
         "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2299,
-          "suite": 3279
+          "inside": 1499,
+          "oceanView": 1709,
+          "balcony": 2274,
+          "suite": 2924
         }
       },
       {
-        "at": "2026-08-09T16:07:51.245Z",
+        "at": "2026-10-29T14:06:50.582Z",
         "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2299,
-          "suite": 3409
+          "inside": 1499,
+          "oceanView": 1699,
+          "balcony": 2274,
+          "suite": 2924
         }
       },
       {
-        "at": "2026-08-10T16:17:26.473Z",
+        "at": "2026-11-06T11:22:33.210Z",
         "prices": {
-          "inside": 1399,
-          "oceanView": 1569,
-          "balcony": 2199,
-          "suite": 3409
+          "inside": 1579,
+          "oceanView": 1769,
+          "balcony": 2289,
+          "suite": 2949
         }
       },
       {
-        "at": "2026-08-10T22:13:12.446Z",
+        "at": "2026-11-09T20:05:14.871Z",
         "prices": {
-          "inside": 1449,
-          "oceanView": 1649,
-          "balcony": 2410,
-          "suite": 3791
+          "inside": 1579,
+          "oceanView": 1769,
+          "balcony": 2289,
+          "suite": 2979
         }
       },
       {
-        "at": "2026-08-11T14:26:48.662Z",
+        "at": "2026-11-16T22:05:06.492Z",
         "prices": {
-          "inside": 1449,
-          "oceanView": 1649,
-          "balcony": 2299,
-          "suite": 3791
+          "inside": 1549,
+          "oceanView": 1749,
+          "balcony": 2239,
+          "suite": 2999
         }
       },
       {
-        "at": "2026-08-12T18:18:19.774Z",
+        "at": "2026-11-24T14:29:57.355Z",
         "prices": {
-          "inside": 1449,
-          "oceanView": 1649,
-          "balcony": 2410,
-          "suite": 3791
+          "inside": 1499,
+          "oceanView": 1699,
+          "balcony": 2139,
+          "suite": 2799
         }
       },
       {
-        "at": "2026-10-07T16:09:59.297Z",
+        "at": "2026-11-26T03:54:56.062Z",
         "prices": {
-          "inside": 1589,
-          "oceanView": 1909,
-          "balcony": 2649,
-          "suite": 3999
+          "inside": 1499,
+          "oceanView": 1689,
+          "balcony": 2139,
+          "suite": 2949
         }
       },
       {
-        "at": "2026-10-13T08:16:11.272Z",
+        "at": "2026-12-04T16:36:53.634Z",
         "prices": {
-          "inside": 1589,
-          "oceanView": 1909,
-          "balcony": 2624,
-          "suite": 3974
-        }
-      },
-      {
-        "at": "2026-10-13T16:09:43.673Z",
-        "prices": {
-          "inside": 1589,
-          "oceanView": 2009,
-          "balcony": 2624,
-          "suite": 3974
-        }
-      },
-      {
-        "at": "2026-12-04T07:03:18.793Z",
-        "prices": {
-          "inside": 1459,
-          "oceanView": 1579,
-          "balcony": 1929,
-          "suite": 2829
+          "inside": 1499,
+          "oceanView": 1699,
+          "balcony": 2189,
+          "suite": 2949
         }
       }
     ],
@@ -21750,6 +22850,15 @@
           "inside": 2279,
           "oceanView": 2949,
           "balcony": 3481
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2279,
+          "oceanView": 2949,
+          "balcony": 3481,
+          "suite": 6033
         }
       }
     ],
@@ -22450,6 +23559,14 @@
           "inside": 4022,
           "suite": 4992
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 4022,
+          "balcony": 4852,
+          "suite": 6182
+        }
       }
     ],
     "princess_OTR11A_SA_20270306": [
@@ -22996,14 +24113,6 @@
     ],
     "princess_FPS15B_YP_20270307": [
       {
-        "at": "2026-10-03T00:21:16.257Z",
-        "prices": {
-          "inside": 1851,
-          "balcony": 2408,
-          "suite": 17931
-        }
-      },
-      {
         "at": "2026-10-03T17:21:36.454Z",
         "prices": {
           "inside": 1851,
@@ -23407,6 +24516,14 @@
         "prices": {
           "inside": 1967,
           "oceanView": 2217,
+          "balcony": 2343,
+          "suite": 2817
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1967,
           "balcony": 2343,
           "suite": 2817
         }
@@ -29851,15 +30968,6 @@
     ],
     "princess_ISL26B_RP_20270328": [
       {
-        "at": "2026-10-09T22:08:08.720Z",
-        "prices": {
-          "inside": 2882,
-          "oceanView": 3214,
-          "balcony": 3405,
-          "suite": 5570
-        }
-      },
-      {
         "at": "2026-10-12T00:26:24.362Z",
         "prices": {
           "inside": 2882,
@@ -30314,17 +31422,17 @@
           "inside": 3044,
           "suite": 3986
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3044,
+          "balcony": 3679,
+          "suite": 4947
+        }
       }
     ],
     "princess_ISY32E_RP_20270328": [
-      {
-        "at": "2026-09-15T20:08:21.591Z",
-        "prices": {
-          "inside": 4789,
-          "balcony": 6843,
-          "suite": 10145
-        }
-      },
       {
         "at": "2026-09-15T22:07:31.105Z",
         "prices": {
@@ -30786,6 +31894,14 @@
         "at": "2026-12-04T07:03:18.793Z",
         "prices": {
           "inside": 4013,
+          "balcony": 4346,
+          "suite": 7129
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3786,
           "balcony": 4346,
           "suite": 7129
         }
@@ -32428,6 +33544,15 @@
           "balcony": 2149,
           "suite": 6281
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 919,
+          "oceanView": 1353,
+          "balcony": 2149,
+          "suite": 5148
+        }
       }
     ],
     "princess_FFB14C_SU_20270328": [
@@ -33529,6 +34654,15 @@
           "balcony": 1931,
           "suite": 2181
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1181,
+          "oceanView": 1531,
+          "balcony": 1931,
+          "suite": 2181
+        }
       }
     ],
     "princess_OTR23B_SA_20270329": [
@@ -34260,14 +35394,6 @@
     ],
     "princess_IAL21C_RP_20270402": [
       {
-        "at": "2026-09-19T08:09:50.837Z",
-        "prices": {
-          "inside": 2241,
-          "balcony": 3350,
-          "suite": 4919
-        }
-      },
-      {
         "at": "2026-09-19T10:07:11.996Z",
         "prices": {
           "inside": 2191,
@@ -34713,6 +35839,14 @@
           "balcony": 4545,
           "suite": 4750
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2480,
+          "balcony": 4254,
+          "suite": 4750
+        }
       }
     ],
     "princess_ZSR28G_AP_20270402": [
@@ -35079,6 +36213,15 @@
           "oceanView": 8519,
           "balcony": 10766,
           "suite": 10473
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 7344,
+          "oceanView": 8519,
+          "balcony": 10363,
+          "suite": 11040
         }
       }
     ],
@@ -35458,6 +36601,15 @@
           "balcony": 4158,
           "suite": 5741
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3035,
+          "oceanView": 4000,
+          "balcony": 4158,
+          "suite": 5741
+        }
       }
     ],
     "princess_ZSM04C_AP_20270402": [
@@ -35581,6 +36733,15 @@
           "inside": 747,
           "oceanView": 1044,
           "balcony": 1223,
+          "suite": 1317
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 747,
+          "oceanView": 1044,
+          "balcony": 1197,
           "suite": 1317
         }
       }
@@ -35864,6 +37025,14 @@
           "inside": 1379,
           "oceanView": 1379,
           "suite": 1539
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1429,
+          "oceanView": 1429,
+          "suite": 1639
         }
       }
     ],
@@ -37009,15 +38178,6 @@
     ],
     "princess_OTR13A_SA_20270408": [
       {
-        "at": "2026-09-14T06:17:47.289Z",
-        "prices": {
-          "inside": 2392,
-          "oceanView": 3052,
-          "balcony": 4902,
-          "suite": 6348
-        }
-      },
-      {
         "at": "2026-09-14T14:09:09.509Z",
         "prices": {
           "inside": 2242,
@@ -37538,6 +38698,15 @@
         "prices": {
           "inside": 2752,
           "oceanView": 3392,
+          "balcony": 4852,
+          "suite": 6172
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2908,
+          "oceanView": 3152,
           "balcony": 4852,
           "suite": 6172
         }
@@ -38154,6 +39323,14 @@
         "prices": {
           "inside": 2062,
           "balcony": 4497,
+          "suite": 5112
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2062,
+          "balcony": 4377,
           "suite": 5112
         }
       }
@@ -39637,6 +40814,13 @@
           "oceanView": 3206,
           "balcony": 4533
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "oceanView": 3206,
+          "balcony": 4633
+        }
       }
     ],
     "princess_ZFS17B_AP_20270517": [
@@ -40690,6 +41874,13 @@
           "balcony": 12222,
           "suite": 26447
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 7666,
+          "balcony": 12222
+        }
       }
     ],
     "princess_FFR36A_EX_20270416": [
@@ -41059,13 +42250,6 @@
       }
     ],
     "princess_FFT25A_EX_20270416": [
-      {
-        "at": "2026-09-22T14:08:51.741Z",
-        "prices": {
-          "inside": 3758,
-          "balcony": 5393
-        }
-      },
       {
         "at": "2026-09-22T16:08:14.729Z",
         "prices": {
@@ -41521,6 +42705,14 @@
         "prices": {
           "inside": 3618,
           "balcony": 5443
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3618,
+          "balcony": 5443,
+          "suite": 5548
         }
       }
     ],
@@ -42193,6 +43385,15 @@
         "at": "2026-12-04T07:03:18.793Z",
         "prices": {
           "inside": 739,
+          "balcony": 929,
+          "suite": 1139
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 739,
+          "oceanView": 939,
           "balcony": 929,
           "suite": 1139
         }
@@ -46460,6 +47661,15 @@
           "balcony": 4100,
           "suite": 5429
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2932,
+          "oceanView": 3839,
+          "balcony": 4064,
+          "suite": 5429
+        }
       }
     ],
     "princess_EAB07A_SU_20270829": [
@@ -50129,6 +51339,14 @@
           "balcony": 3474,
           "suite": 3259
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2179,
+          "oceanView": 3209,
+          "suite": 3259
+        }
       }
     ],
     "princess_ERR42B_EX_20270501": [
@@ -53434,6 +54652,13 @@
           "inside": 1390,
           "oceanView": 2096
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1318,
+          "oceanView": 2096
+        }
       }
     ],
     "princess_OYR10V_DI_20270508": [
@@ -54587,6 +55812,15 @@
           "oceanView": 3701,
           "balcony": 3807,
           "suite": 4141
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2818,
+          "oceanView": 3701,
+          "balcony": 3807,
+          "suite": 4594
         }
       }
     ],
@@ -56351,15 +57585,6 @@
     ],
     "princess_ETR11A_EX_20270511": [
       {
-        "at": "2026-09-15T20:08:21.591Z",
-        "prices": {
-          "inside": 2499,
-          "oceanView": 3868,
-          "balcony": 3980,
-          "suite": 4245
-        }
-      },
-      {
         "at": "2026-09-15T22:07:31.105Z",
         "prices": {
           "inside": 1824,
@@ -56829,6 +58054,13 @@
         "at": "2026-12-03T09:43:48.173Z",
         "prices": {
           "inside": 1845,
+          "suite": 3571
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1749,
           "suite": 3571
         }
       }
@@ -57475,6 +58707,14 @@
           "balcony": 5688,
           "suite": 6894
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3918,
+          "oceanView": 5838,
+          "suite": 5853
+        }
       }
     ],
     "princess_ASR10A_RU_20270511": [
@@ -58113,15 +59353,6 @@
     ],
     "princess_ALV12A_EP_20270513": [
       {
-        "at": "2026-09-10T18:09:54.906Z",
-        "prices": {
-          "inside": 1418,
-          "oceanView": 2053,
-          "balcony": 2845,
-          "suite": 4051
-        }
-      },
-      {
         "at": "2026-09-13T14:07:09.838Z",
         "prices": {
           "inside": 1418,
@@ -58568,6 +59799,13 @@
         "at": "2026-12-03T09:43:48.173Z",
         "prices": {
           "oceanView": 1847
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "oceanView": 1847,
+          "balcony": 3267
         }
       }
     ],
@@ -59369,26 +60607,132 @@
         }
       }
     ],
-    "princess_AYR14B_XP_20280520": [
+    "princess_AYR14B_XP_20270904": [
       {
-        "at": "2026-11-15T18:05:51.117Z",
+        "at": "2026-07-23T22:21:34.053Z",
         "prices": {
-          "inside": 1863,
-          "balcony": 4437
+          "inside": 1338,
+          "balcony": 3446
         }
       },
       {
-        "at": "2026-11-26T03:54:56.062Z",
+        "at": "2026-07-25T03:03:00.381Z",
         "prices": {
-          "inside": 1763,
-          "balcony": 4326
+          "inside": 1338,
+          "balcony": 3446,
+          "suite": 4136
         }
       },
       {
-        "at": "2026-12-03T09:43:48.173Z",
+        "at": "2026-07-25T22:18:42.322Z",
         "prices": {
-          "inside": 1763,
-          "balcony": 3938
+          "inside": 1338,
+          "balcony": 3446
+        }
+      },
+      {
+        "at": "2026-07-28T08:56:14.534Z",
+        "prices": {
+          "inside": 1363,
+          "balcony": 3596
+        }
+      },
+      {
+        "at": "2026-07-31T06:59:17.691Z",
+        "prices": {
+          "inside": 1288,
+          "balcony": 3496
+        }
+      },
+      {
+        "at": "2026-08-04T08:57:15.657Z",
+        "prices": {
+          "inside": 1363,
+          "balcony": 3596
+        }
+      },
+      {
+        "at": "2026-08-07T14:22:15.075Z",
+        "prices": {
+          "inside": 1155,
+          "balcony": 3446
+        }
+      },
+      {
+        "at": "2026-08-12T20:14:10.820Z",
+        "prices": {
+          "inside": 1308,
+          "balcony": 3456
+        }
+      },
+      {
+        "at": "2026-08-16T14:05:52.860Z",
+        "prices": {
+          "inside": 1389,
+          "balcony": 3456
+        }
+      },
+      {
+        "at": "2026-08-16T22:03:58.234Z",
+        "prices": {
+          "inside": 1389,
+          "balcony": 3513
+        }
+      },
+      {
+        "at": "2026-08-17T12:06:41.409Z",
+        "prices": {
+          "inside": 1389,
+          "suite": 3544
+        }
+      },
+      {
+        "at": "2026-08-19T22:07:49.508Z",
+        "prices": {
+          "inside": 1489,
+          "suite": 3694
+        }
+      },
+      {
+        "at": "2026-08-22T06:07:27.649Z",
+        "prices": {
+          "inside": 1589,
+          "suite": 3844
+        }
+      },
+      {
+        "at": "2026-08-22T08:06:28.053Z",
+        "prices": {
+          "inside": 1489,
+          "suite": 3694
+        }
+      },
+      {
+        "at": "2026-08-24T14:15:27.567Z",
+        "prices": {
+          "inside": 1489,
+          "balcony": 3150
+        }
+      },
+      {
+        "at": "2026-08-25T02:25:59.324Z",
+        "prices": {
+          "inside": 1489,
+          "suite": 3694
+        }
+      },
+      {
+        "at": "2026-11-12T20:05:22.355Z",
+        "prices": {
+          "inside": 1814,
+          "balcony": 3928
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1748,
+          "balcony": 3868
         }
       }
     ],
@@ -61999,17 +63343,17 @@
           "balcony": 1774,
           "suite": 2029
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1579,
+          "balcony": 1774,
+          "suite": 2029
+        }
       }
     ],
     "princess_ERA10E_EX_20270522": [
-      {
-        "at": "2026-10-21T08:10:36.913Z",
-        "prices": {
-          "inside": 2126,
-          "oceanView": 2664,
-          "suite": 2864
-        }
-      },
       {
         "at": "2026-10-21T16:08:30.829Z",
         "prices": {
@@ -62439,6 +63783,13 @@
         "at": "2026-12-03T09:43:48.173Z",
         "prices": {
           "suite": 3295
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "balcony": 2898,
+          "suite": 3343
         }
       }
     ],
@@ -63706,6 +65057,15 @@
         "at": "2026-12-04T07:03:18.793Z",
         "prices": {
           "inside": 6079,
+          "oceanView": 10039,
+          "balcony": 10748,
+          "suite": 13169
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 6410,
           "oceanView": 10039,
           "balcony": 10748,
           "suite": 13169
@@ -73023,12 +74383,6 @@
     ],
     "princess_ESR08A_GP_20270625": [
       {
-        "at": "2026-10-07T06:13:29.619Z",
-        "prices": {
-          "suite": 5799
-        }
-      },
-      {
         "at": "2026-10-09T08:12:51.929Z",
         "prices": {
           "suite": 5564
@@ -73422,6 +74776,13 @@
         "at": "2026-12-02T07:29:29.971Z",
         "prices": {
           "balcony": 4599,
+          "suite": 6589
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "balcony": 4479,
           "suite": 6589
         }
       }
@@ -80318,14 +81679,6 @@
     ],
     "princess_ERS10P_GP_20270720": [
       {
-        "at": "2026-10-01T00:26:39.423Z",
-        "prices": {
-          "inside": 1754,
-          "balcony": 2740,
-          "suite": 4169
-        }
-      },
-      {
         "at": "2026-10-02T00:23:28.661Z",
         "prices": {
           "inside": 1804,
@@ -80769,6 +82122,15 @@
           "oceanView": 3929,
           "balcony": 3063,
           "suite": 3763
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2029,
+          "oceanView": 3929,
+          "balcony": 3063,
+          "suite": 5013
         }
       }
     ],
@@ -82986,6 +84348,15 @@
           "balcony": 4728,
           "suite": 4941
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3941,
+          "oceanView": 4441,
+          "balcony": 4728,
+          "suite": 4941
+        }
       }
     ],
     "princess_ESR14P_YP_20270724": [
@@ -84994,14 +86365,6 @@
     ],
     "princess_FSN22B_GP_20270730": [
       {
-        "at": "2026-09-24T22:07:37.764Z",
-        "prices": {
-          "inside": 4321,
-          "balcony": 5336,
-          "suite": 6131
-        }
-      },
-      {
         "at": "2026-09-25T00:21:41.511Z",
         "prices": {
           "inside": 4321,
@@ -85444,6 +86807,14 @@
         "at": "2026-11-27T17:47:44.316Z",
         "prices": {
           "inside": 5001,
+          "suite": 6351
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 4701,
+          "balcony": 5051,
           "suite": 6351
         }
       }
@@ -93723,6 +95094,15 @@
           "balcony": 4164,
           "suite": 6734
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3094,
+          "oceanView": 3996,
+          "balcony": 4164,
+          "suite": 7559
+        }
       }
     ],
     "princess_OTR17B_SA_20270828": [
@@ -94912,6 +96292,15 @@
           "oceanView": 5349,
           "balcony": 7778
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3898,
+          "oceanView": 5349,
+          "balcony": 7778,
+          "suite": 8078
+        }
       }
     ],
     "princess_OTR10B_SA_20270904": [
@@ -96060,6 +97449,15 @@
           "balcony": 2879,
           "suite": 3129
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1931,
+          "oceanView": 2929,
+          "balcony": 3383,
+          "suite": 3129
+        }
       }
     ],
     "princess_EAR40A_EX_20270904": [
@@ -96648,15 +98046,6 @@
     ],
     "princess_EAR21A_EX_20270904": [
       {
-        "at": "2026-09-09T08:11:03.893Z",
-        "prices": {
-          "inside": 3468,
-          "oceanView": 5088,
-          "balcony": 5327,
-          "suite": 5888
-        }
-      },
-      {
         "at": "2026-09-15T20:08:21.591Z",
         "prices": {
           "inside": 4751,
@@ -97145,6 +98534,14 @@
         "prices": {
           "inside": 3388,
           "oceanView": 5368
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3388,
+          "oceanView": 5368,
+          "suite": 13388
         }
       }
     ],
@@ -99270,6 +100667,13 @@
         "at": "2026-12-03T09:43:48.173Z",
         "prices": {
           "inside": 1746,
+          "oceanView": 2315
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1620,
           "oceanView": 2315
         }
       }
@@ -102088,6 +103492,15 @@
           "oceanView": 2240,
           "balcony": 3640,
           "suite": 5710
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1390,
+          "oceanView": 2240,
+          "balcony": 3640,
+          "suite": 5460
         }
       }
     ],
@@ -106678,14 +108091,6 @@
     ],
     "princess_MVL14A_XP_20270925": [
       {
-        "at": "2026-09-05T16:07:32.624Z",
-        "prices": {
-          "inside": 1348,
-          "balcony": 1793,
-          "suite": 2317
-        }
-      },
-      {
         "at": "2026-09-08T14:09:12.422Z",
         "prices": {
           "inside": 1348,
@@ -107124,6 +108529,13 @@
         "prices": {
           "inside": 1292,
           "suite": 1930
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1301,
+          "suite": 2074
         }
       }
     ],
@@ -109453,6 +110865,15 @@
           "oceanView": 2789,
           "balcony": 3199,
           "suite": 2999
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2599,
+          "oceanView": 2939,
+          "balcony": 3349,
+          "suite": 3049
         }
       }
     ],
@@ -112992,6 +114413,15 @@
           "inside": 2388,
           "oceanView": 2678,
           "balcony": 3198,
+          "suite": 4838
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 2388,
+          "oceanView": 2678,
+          "balcony": 3098,
           "suite": 4838
         }
       }
@@ -119344,6 +120774,206 @@
           "oceanView": 345,
           "balcony": 359,
           "suite": 719
+        }
+      }
+    ],
+    "princess_TLF16H_EP_20271024": [
+      {
+        "at": "2026-05-29T18:29:37.417Z",
+        "prices": {
+          "inside": 1499,
+          "oceanView": 1799,
+          "balcony": 2499,
+          "suite": 3199
+        }
+      },
+      {
+        "at": "2026-06-03T14:25:08.048Z",
+        "prices": {
+          "inside": 1424,
+          "oceanView": 1724,
+          "balcony": 2374,
+          "suite": 3024
+        }
+      },
+      {
+        "at": "2026-06-08T23:09:59.467Z",
+        "prices": {
+          "inside": 1499,
+          "oceanView": 1799,
+          "balcony": 2499,
+          "suite": 3199
+        }
+      },
+      {
+        "at": "2026-06-10T00:45:43.085Z",
+        "prices": {
+          "inside": 1599,
+          "oceanView": 1899,
+          "balcony": 2499,
+          "suite": 3499
+        }
+      },
+      {
+        "at": "2026-07-02T00:41:32.766Z",
+        "prices": {
+          "inside": 1599,
+          "oceanView": 1899,
+          "balcony": 2499,
+          "suite": 3719
+        }
+      },
+      {
+        "at": "2026-10-15T14:08:35.816Z",
+        "prices": {
+          "inside": 1219,
+          "oceanView": 1699,
+          "balcony": 2714,
+          "suite": 3324
+        }
+      },
+      {
+        "at": "2026-10-16T08:10:42.063Z",
+        "prices": {
+          "inside": 1194,
+          "oceanView": 1674,
+          "balcony": 2664,
+          "suite": 3274
+        }
+      },
+      {
+        "at": "2026-10-18T04:08:40.439Z",
+        "prices": {
+          "inside": 1635,
+          "oceanView": 2292,
+          "balcony": 3649,
+          "suite": 4484
+        }
+      },
+      {
+        "at": "2026-10-18T06:11:48.447Z",
+        "prices": {
+          "inside": 1194,
+          "oceanView": 1674,
+          "balcony": 2664,
+          "suite": 3274
+        }
+      },
+      {
+        "at": "2026-10-21T08:10:36.913Z",
+        "prices": {
+          "inside": 1219,
+          "oceanView": 1699,
+          "balcony": 2714,
+          "suite": 3324
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 1670,
+          "oceanView": 2327,
+          "balcony": 3718,
+          "suite": 4553
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 1144,
+          "oceanView": 1624,
+          "balcony": 2614,
+          "suite": 3199
+        }
+      },
+      {
+        "at": "2026-10-24T22:07:00.602Z",
+        "prices": {
+          "inside": 1209,
+          "oceanView": 1699,
+          "balcony": 2739,
+          "suite": 3349
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 1144,
+          "oceanView": 1624,
+          "balcony": 2614,
+          "suite": 3199
+        }
+      },
+      {
+        "at": "2026-10-27T08:20:00.140Z",
+        "prices": {
+          "inside": 1219,
+          "oceanView": 1699,
+          "balcony": 2714,
+          "suite": 3324
+        }
+      },
+      {
+        "at": "2026-10-29T14:06:50.582Z",
+        "prices": {
+          "inside": 1199,
+          "oceanView": 1629,
+          "balcony": 2624,
+          "suite": 3274
+        }
+      },
+      {
+        "at": "2026-11-06T11:22:33.210Z",
+        "prices": {
+          "inside": 1349,
+          "oceanView": 1739,
+          "balcony": 2699,
+          "suite": 3299
+        }
+      },
+      {
+        "at": "2026-11-10T18:05:23.628Z",
+        "prices": {
+          "inside": 1349,
+          "oceanView": 1809,
+          "balcony": 2699,
+          "suite": 3299
+        }
+      },
+      {
+        "at": "2026-11-17T16:06:36.031Z",
+        "prices": {
+          "inside": 1399,
+          "oceanView": 1909,
+          "balcony": 2599,
+          "suite": 3299
+        }
+      },
+      {
+        "at": "2026-11-24T14:29:57.355Z",
+        "prices": {
+          "inside": 1349,
+          "oceanView": 1859,
+          "balcony": 2499,
+          "suite": 3099
+        }
+      },
+      {
+        "at": "2026-11-26T03:54:56.062Z",
+        "prices": {
+          "inside": 1349,
+          "oceanView": 1909,
+          "balcony": 2399,
+          "suite": 3059
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1349,
+          "oceanView": 1979,
+          "balcony": 2399,
+          "suite": 3059
         }
       }
     ],
@@ -131620,6 +133250,13 @@
         "at": "2026-11-30T18:07:54.105Z",
         "prices": {
           "inside": 1228,
+          "oceanView": 1468
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1298,
           "oceanView": 1468
         }
       }
@@ -149818,6 +151455,14 @@
           "inside": 1128,
           "suite": 1338
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1128,
+          "balcony": 1248,
+          "suite": 2528
+        }
       }
     ],
     "princess_CFR12H_CB_20280113": [
@@ -152542,13 +154187,6 @@
     ],
     "princess_FBS53A_MJ_20280124": [
       {
-        "at": "2026-10-14T14:08:12.543Z",
-        "prices": {
-          "balcony": 10824,
-          "suite": 12192
-        }
-      },
-      {
         "at": "2026-10-15T04:09:08.005Z",
         "prices": {
           "balcony": 10917,
@@ -152999,6 +154637,13 @@
         "prices": {
           "inside": 8041,
           "suite": 26113
+        }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 8041,
+          "suite": 9761
         }
       }
     ],
@@ -156289,6 +157934,14 @@
           "inside": 1448,
           "suite": 1648
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1448,
+          "balcony": 1548,
+          "suite": 2708
+        }
       }
     ],
     "princess_CFF07L_YP_20280220": [
@@ -158652,6 +160305,273 @@
           "oceanView": 4400,
           "balcony": 6081,
           "suite": 7724
+        }
+      }
+    ],
+    "princess_ZSR28A_AP_20280302": [
+      {
+        "at": "2026-09-05T16:07:32.624Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 5990,
+          "balcony": 9999
+        }
+      },
+      {
+        "at": "2026-09-09T06:13:31.381Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199
+        }
+      },
+      {
+        "at": "2026-09-09T14:08:06.429Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199,
+          "suite": 11929
+        }
+      },
+      {
+        "at": "2026-09-10T14:07:18.152Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199
+        }
+      },
+      {
+        "at": "2026-09-14T18:09:12.514Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199,
+          "suite": 12484
+        }
+      },
+      {
+        "at": "2026-09-15T20:08:21.591Z",
+        "prices": {
+          "inside": 6547,
+          "oceanView": 7948,
+          "balcony": 12602,
+          "suite": 17103
+        }
+      },
+      {
+        "at": "2026-09-15T22:07:31.105Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199,
+          "suite": 12484
+        }
+      },
+      {
+        "at": "2026-09-22T04:09:27.414Z",
+        "prices": {
+          "inside": 4779,
+          "oceanView": 5801,
+          "balcony": 9199
+        }
+      },
+      {
+        "at": "2026-10-13T06:16:18.558Z",
+        "prices": {
+          "inside": 4729,
+          "oceanView": 5801,
+          "balcony": 9049
+        }
+      },
+      {
+        "at": "2026-10-13T08:16:11.272Z",
+        "prices": {
+          "inside": 4729,
+          "oceanView": 7609,
+          "balcony": 9049
+        }
+      },
+      {
+        "at": "2026-10-14T08:10:57.256Z",
+        "prices": {
+          "inside": 4729,
+          "oceanView": 7609,
+          "balcony": 9049,
+          "suite": 12334
+        }
+      },
+      {
+        "at": "2026-10-15T08:10:39.734Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 7878,
+          "balcony": 9329,
+          "suite": 12662
+        }
+      },
+      {
+        "at": "2026-10-17T08:09:02.760Z",
+        "prices": {
+          "inside": 4859,
+          "oceanView": 7828,
+          "balcony": 9254,
+          "suite": 12562
+        }
+      },
+      {
+        "at": "2026-10-17T16:07:23.247Z",
+        "prices": {
+          "inside": 4859,
+          "oceanView": 7828,
+          "balcony": 9254
+        }
+      },
+      {
+        "at": "2026-10-18T04:08:40.439Z",
+        "prices": {
+          "inside": 6656,
+          "oceanView": 10723,
+          "balcony": 12677
+        }
+      },
+      {
+        "at": "2026-10-18T06:11:48.447Z",
+        "prices": {
+          "inside": 4859,
+          "oceanView": 7828,
+          "balcony": 9254
+        }
+      },
+      {
+        "at": "2026-10-20T08:10:34.896Z",
+        "prices": {
+          "inside": 4859,
+          "oceanView": 7828,
+          "balcony": 9254,
+          "suite": 12562
+        }
+      },
+      {
+        "at": "2026-10-21T08:10:36.913Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 7878,
+          "balcony": 9329,
+          "suite": 12662
+        }
+      },
+      {
+        "at": "2026-10-23T06:13:28.418Z",
+        "prices": {
+          "inside": 6725,
+          "oceanView": 10792,
+          "balcony": 12780,
+          "suite": 17347
+        }
+      },
+      {
+        "at": "2026-10-23T08:10:28.896Z",
+        "prices": {
+          "inside": 4809,
+          "oceanView": 7778,
+          "balcony": 9179,
+          "suite": 12462
+        }
+      },
+      {
+        "at": "2026-10-24T22:07:00.602Z",
+        "prices": {
+          "inside": 5059,
+          "oceanView": 8028,
+          "balcony": 9629,
+          "suite": 13062
+        }
+      },
+      {
+        "at": "2026-10-25T00:21:51.232Z",
+        "prices": {
+          "inside": 4809,
+          "oceanView": 7778,
+          "balcony": 9179,
+          "suite": 12462
+        }
+      },
+      {
+        "at": "2026-10-25T22:06:31.955Z",
+        "prices": {
+          "inside": 4809,
+          "oceanView": 7778,
+          "balcony": 9179
+        }
+      },
+      {
+        "at": "2026-10-28T06:10:20.034Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 8626,
+          "balcony": 9329,
+          "suite": 12089
+        }
+      },
+      {
+        "at": "2026-10-30T08:08:13.644Z",
+        "prices": {
+          "inside": 4884,
+          "oceanView": 8601,
+          "balcony": 9079,
+          "suite": 11789
+        }
+      },
+      {
+        "at": "2026-10-31T06:07:25.529Z",
+        "prices": {
+          "inside": 4884,
+          "oceanView": 8601,
+          "balcony": 9079
+        }
+      },
+      {
+        "at": "2026-10-31T08:05:59.973Z",
+        "prices": {
+          "inside": 4884,
+          "oceanView": 8601,
+          "balcony": 9079,
+          "suite": 12362
+        }
+      },
+      {
+        "at": "2026-11-06T11:22:33.210Z",
+        "prices": {
+          "inside": 4984,
+          "oceanView": 8701,
+          "balcony": 9479,
+          "suite": 12812
+        }
+      },
+      {
+        "at": "2026-11-09T20:05:14.871Z",
+        "prices": {
+          "inside": 4984,
+          "oceanView": 8701,
+          "balcony": 9479
+        }
+      },
+      {
+        "at": "2026-11-28T09:42:59.552Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 8626,
+          "balcony": 9329
+        }
+      },
+      {
+        "at": "2026-12-03T09:43:48.173Z",
+        "prices": {
+          "inside": 4909,
+          "oceanView": 8626,
+          "balcony": 9624
         }
       }
     ],
@@ -194438,361 +196358,6 @@
         }
       }
     ],
-    "princess_ECS20B_CB_20280707": [
-      {
-        "at": "2026-09-05T16:07:32.624Z",
-        "prices": {
-          "inside": 3241,
-          "oceanView": 3552,
-          "balcony": 4666,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-06T20:07:30.182Z",
-        "prices": {
-          "inside": 3241,
-          "oceanView": 3490,
-          "balcony": 4666,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-08T14:09:12.422Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3520,
-          "balcony": 4666,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-11T02:11:51.399Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5141,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-11T04:09:59.224Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 4666,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-14T20:08:22.078Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5141,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-15T18:08:36.686Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5259,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-15T20:08:21.591Z",
-        "prices": {
-          "inside": 4622,
-          "oceanView": 4781,
-          "balcony": 7204,
-          "suite": 7514
-        }
-      },
-      {
-        "at": "2026-09-15T22:07:31.105Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5259,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-18T00:20:51.595Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-18T20:07:46.661Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 4666,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-19T00:20:31.605Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-19T08:09:50.837Z",
-        "prices": {
-          "inside": 3686,
-          "oceanView": 3815,
-          "suite": 6049
-        }
-      },
-      {
-        "at": "2026-09-19T10:07:11.996Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-25T08:11:23.124Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5259,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-25T16:09:27.934Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-25T18:10:00.849Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490
-        }
-      },
-      {
-        "at": "2026-09-29T08:12:14.946Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "balcony": 5259,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-29T16:09:46.813Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-09-30T20:10:06.419Z",
-        "prices": {
-          "inside": 3686,
-          "oceanView": 3815,
-          "suite": 6049
-        }
-      },
-      {
-        "at": "2026-09-30T22:08:18.976Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490,
-          "suite": 5485
-        }
-      },
-      {
-        "at": "2026-10-04T17:24:16.596Z",
-        "prices": {
-          "inside": 3374,
-          "oceanView": 3490
-        }
-      },
-      {
-        "at": "2026-10-10T00:23:36.898Z",
-        "prices": {
-          "inside": 3374
-        }
-      },
-      {
-        "at": "2026-10-13T06:16:18.558Z",
-        "prices": {
-          "inside": 3351
-        }
-      },
-      {
-        "at": "2026-10-16T08:10:42.063Z",
-        "prices": {
-          "inside": 3301
-        }
-      },
-      {
-        "at": "2026-10-17T08:09:02.760Z",
-        "prices": {
-          "inside": 3301,
-          "oceanView": 3390
-        }
-      },
-      {
-        "at": "2026-10-18T04:08:40.439Z",
-        "prices": {
-          "inside": 4521,
-          "oceanView": 4643
-        }
-      },
-      {
-        "at": "2026-10-18T06:11:48.447Z",
-        "prices": {
-          "inside": 3301,
-          "oceanView": 3390
-        }
-      },
-      {
-        "at": "2026-10-21T08:10:36.913Z",
-        "prices": {
-          "inside": 3351,
-          "oceanView": 3440
-        }
-      },
-      {
-        "at": "2026-10-23T06:13:28.418Z",
-        "prices": {
-          "inside": 4590,
-          "oceanView": 4712
-        }
-      },
-      {
-        "at": "2026-10-23T08:10:28.896Z",
-        "prices": {
-          "inside": 3251,
-          "oceanView": 3340
-        }
-      },
-      {
-        "at": "2026-10-24T22:07:00.602Z",
-        "prices": {
-          "inside": 3816,
-          "oceanView": 3915
-        }
-      },
-      {
-        "at": "2026-10-25T00:21:51.232Z",
-        "prices": {
-          "inside": 3251,
-          "oceanView": 3340
-        }
-      },
-      {
-        "at": "2026-10-27T08:20:00.140Z",
-        "prices": {
-          "inside": 3351,
-          "oceanView": 3440
-        }
-      },
-      {
-        "at": "2026-10-30T08:08:13.644Z",
-        "prices": {
-          "inside": 3326,
-          "oceanView": 3415
-        }
-      },
-      {
-        "at": "2026-11-06T11:22:33.210Z",
-        "prices": {
-          "inside": 3426,
-          "oceanView": 3515
-        }
-      },
-      {
-        "at": "2026-11-10T20:05:16.234Z",
-        "prices": {
-          "inside": 3426,
-          "oceanView": 3515,
-          "suite": 5992
-        }
-      },
-      {
-        "at": "2026-11-10T22:05:26.847Z",
-        "prices": {
-          "inside": 3453,
-          "oceanView": 3515,
-          "suite": 5705
-        }
-      },
-      {
-        "at": "2026-11-13T16:05:43.036Z",
-        "prices": {
-          "inside": 3453,
-          "oceanView": 3515
-        }
-      },
-      {
-        "at": "2026-11-16T22:05:06.492Z",
-        "prices": {
-          "inside": 3453
-        }
-      },
-      {
-        "at": "2026-11-17T02:07:50.679Z",
-        "prices": {
-          "inside": 3480
-        }
-      },
-      {
-        "at": "2026-11-17T04:06:04.887Z",
-        "prices": {
-          "inside": 3533
-        }
-      },
-      {
-        "at": "2026-11-20T14:46:52.092Z",
-        "prices": {
-          "inside": 3480,
-          "balcony": 4706
-        }
-      },
-      {
-        "at": "2026-11-21T05:17:32.700Z",
-        "prices": {
-          "inside": 3480
-        }
-      },
-      {
-        "at": "2026-11-24T14:29:57.355Z",
-        "prices": {
-          "inside": 3378
-        }
-      },
-      {
-        "at": "2026-11-28T09:42:59.552Z",
-        "prices": {
-          "balcony": 4556
-        }
-      },
-      {
-        "at": "2026-12-01T09:13:09.961Z",
-        "prices": {
-          "inside": 3405
-        }
-      }
-    ],
     "princess_EAR14E_EX_20280708": [
       {
         "at": "2026-09-05T16:07:32.624Z",
@@ -203697,6 +205262,15 @@
           "balcony": 3109,
           "suite": 4149
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 1824,
+          "oceanView": 2324,
+          "balcony": 3289,
+          "suite": 4149
+        }
       }
     ],
     "princess_FSB48A_MJ_20281004": [
@@ -209960,6 +211534,13 @@
           "oceanView": 3875,
           "balcony": 5117
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 3449,
+          "oceanView": 3875
+        }
       }
     ],
     "princess_CPR07F_SU_20290202": [
@@ -211412,8 +212993,17 @@
           "balcony": 18331,
           "suite": 24131
         }
+      },
+      {
+        "at": "2026-12-04T16:36:53.634Z",
+        "prices": {
+          "inside": 11491,
+          "oceanView": 15331,
+          "balcony": 17851,
+          "suite": 24131
+        }
       }
     ]
   },
-  "scrapedAt": "2026-12-04T07:03:18.793Z"
+  "scrapedAt": "2026-12-04T16:36:53.634Z"
 }
