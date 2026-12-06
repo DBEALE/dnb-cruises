@@ -3,7 +3,7 @@
     "id": "ncl-cruises",
     "name": "Norwegian Cruise Line"
   },
-  "count": 950,
+  "count": 954,
   "cruises": [
     {
       "provider": "Norwegian Cruise Line",
@@ -72927,6 +72927,340 @@
         }
       ],
       "lastSeenAt": "2026-11-20T05:24:44.534Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_LUNA7MIARTBBPICMACZMMIA_2026-12-05",
+      "shipName": "Norwegian Luna",
+      "shipClass": "Prima",
+      "shipLaunchYear": 2024,
+      "itinerary": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "departureDate": "2026-12-05",
+      "duration": "7-day Cruise",
+      "departurePort": "Miami",
+      "departureRegion": "Americas",
+      "destination": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "destinationPort": "Miami",
+      "arrivalDate": "2026-12-12",
+      "priceFrom": "699",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=LUNA7MIARTBBPICMACZMMIA&voyageId=23367513&sailDate=2026-12-05&departureDate=2026-12-05&shipCode=LUNA&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "699",
+        "oceanView": null,
+        "balcony": null,
+        "suite": "1509"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "suite": "MINISUITE"
+      },
+      "seaDays": 2,
+      "priceCheckedAt": "2026-11-29T05:11:15.127Z",
+      "firstSeenAt": "2026-09-12T16:07:28.973Z",
+      "priceHistory": [
+        {
+          "at": "2026-09-12T16:07:28.973Z",
+          "prices": {
+            "inside": 520,
+            "oceanView": 555,
+            "balcony": 850,
+            "suite": 1240
+          }
+        },
+        {
+          "at": "2026-09-26T10:07:13.754Z",
+          "prices": {
+            "inside": 480,
+            "oceanView": 520,
+            "balcony": 850,
+            "suite": 1125
+          }
+        },
+        {
+          "at": "2026-10-21T10:07:25.404Z",
+          "prices": {
+            "inside": 599,
+            "oceanView": 699,
+            "balcony": 949,
+            "suite": 1324
+          }
+        },
+        {
+          "at": "2026-11-06T11:22:33.262Z",
+          "prices": {
+            "inside": 549,
+            "oceanView": 649,
+            "balcony": 879,
+            "suite": 1349
+          }
+        },
+        {
+          "at": "2026-11-29T05:11:15.127Z",
+          "prices": {
+            "inside": 699,
+            "suite": 1509
+          }
+        }
+      ],
+      "lastSeenAt": "2026-11-29T05:11:15.127Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_DAWN5JAXNPINASJAX_2026-12-05",
+      "shipName": "Norwegian Dawn",
+      "shipClass": "Dawn",
+      "shipLaunchYear": 2002,
+      "itinerary": "Bahamas: Great Stirrup Cay & Nassau",
+      "departureDate": "2026-12-05",
+      "duration": "5-day Cruise",
+      "departurePort": "Jacksonville, Florida",
+      "departureRegion": "Americas",
+      "destination": "Bahamas: Great Stirrup Cay & Nassau",
+      "destinationPort": "Jacksonville, Florida",
+      "arrivalDate": "2026-12-10",
+      "priceFrom": "259",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=DAWN5JAXNPINASJAX&voyageId=25382934&sailDate=2026-12-05&departureDate=2026-12-05&shipCode=DAWN&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "259",
+        "oceanView": "269",
+        "balcony": "349",
+        "suite": "419"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "oceanView": "OCEANVIEW",
+        "balcony": "BALCONY",
+        "suite": "MINISUITE"
+      },
+      "seaDays": 2,
+      "priceCheckedAt": "2026-11-16T18:06:12.243Z",
+      "firstSeenAt": "2026-09-12T16:07:28.973Z",
+      "priceHistory": [
+        {
+          "at": "2026-09-12T16:07:28.973Z",
+          "prices": {
+            "inside": 325,
+            "oceanView": 360,
+            "balcony": 520,
+            "suite": 635
+          }
+        },
+        {
+          "at": "2026-09-19T04:08:49.068Z",
+          "prices": {
+            "inside": 325,
+            "oceanView": 355,
+            "balcony": 520,
+            "suite": 620
+          }
+        },
+        {
+          "at": "2026-09-26T10:07:13.754Z",
+          "prices": {
+            "inside": 305,
+            "oceanView": 325,
+            "balcony": 490,
+            "suite": 590
+          }
+        },
+        {
+          "at": "2026-10-16T10:08:04.875Z",
+          "prices": {
+            "inside": 249,
+            "oceanView": 349,
+            "balcony": 489,
+            "suite": 599
+          }
+        },
+        {
+          "at": "2026-10-29T06:10:22.786Z",
+          "prices": {
+            "inside": 319,
+            "oceanView": 349,
+            "balcony": 489,
+            "suite": 529
+          }
+        },
+        {
+          "at": "2026-11-16T18:06:12.243Z",
+          "prices": {
+            "inside": 259,
+            "oceanView": 269,
+            "balcony": 349,
+            "suite": 419
+          }
+        }
+      ],
+      "lastSeenAt": "2026-11-16T18:06:12.243Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_VIVA7GALCZMRTBBPICMAGAL_2026-12-05",
+      "shipName": "Norwegian Viva",
+      "shipClass": "Prima",
+      "shipLaunchYear": 2023,
+      "itinerary": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "departureDate": "2026-12-05",
+      "duration": "7-day Cruise",
+      "departurePort": "Galveston",
+      "departureRegion": "Americas",
+      "destination": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "destinationPort": "Galveston",
+      "arrivalDate": "2026-12-12",
+      "priceFrom": "589",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=VIVA7GALCZMRTBBPICMAGAL&voyageId=23369081&sailDate=2026-12-05&departureDate=2026-12-05&shipCode=VIVA&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "589",
+        "oceanView": "659",
+        "balcony": "739",
+        "suite": "1279"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "oceanView": "OCEANVIEW",
+        "balcony": "BALCONY",
+        "suite": "MINISUITE"
+      },
+      "seaDays": 2,
+      "priceCheckedAt": "2026-11-14T04:05:45.348Z",
+      "firstSeenAt": "2026-09-12T16:07:28.973Z",
+      "priceHistory": [
+        {
+          "at": "2026-09-12T16:07:28.973Z",
+          "prices": {
+            "inside": 505,
+            "oceanView": 585,
+            "balcony": 780,
+            "suite": 1235
+          }
+        },
+        {
+          "at": "2026-09-19T04:08:49.068Z",
+          "prices": {
+            "inside": 495,
+            "oceanView": 570,
+            "balcony": 750,
+            "suite": 1235
+          }
+        },
+        {
+          "at": "2026-09-26T10:07:13.754Z",
+          "prices": {
+            "inside": 495,
+            "oceanView": 550,
+            "balcony": 725,
+            "suite": 1235
+          }
+        },
+        {
+          "at": "2026-10-27T06:14:04.272Z",
+          "prices": {
+            "inside": 629,
+            "oceanView": 669,
+            "balcony": 859,
+            "suite": 1389
+          }
+        },
+        {
+          "at": "2026-11-14T04:05:45.348Z",
+          "prices": {
+            "inside": 589,
+            "oceanView": 659,
+            "balcony": 739,
+            "suite": 1279
+          }
+        }
+      ],
+      "lastSeenAt": "2026-11-14T04:05:45.348Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_LUNA7MIARTBBPICZMCMAMIA_2026-12-05",
+      "shipName": "Norwegian Luna",
+      "shipClass": "Prima",
+      "shipLaunchYear": 2024,
+      "itinerary": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "departureDate": "2026-12-05",
+      "duration": "7-day Cruise",
+      "departurePort": "Miami",
+      "departureRegion": "Americas",
+      "destination": "Caribbean: Harvest Caye, Cozumel & Roatan",
+      "destinationPort": "Miami",
+      "arrivalDate": "2026-12-12",
+      "priceFrom": "699",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=LUNA7MIARTBBPICMACZMMIA&voyageId=23367513&sailDate=2026-12-05&departureDate=2026-12-05&shipCode=LUNA&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "699",
+        "oceanView": null,
+        "balcony": null,
+        "suite": "1509"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "suite": "MINISUITE"
+      },
+      "seaDays": 2,
+      "priceCheckedAt": "2026-11-29T05:11:15.127Z",
+      "firstSeenAt": "2026-09-15T16:08:24.122Z",
+      "priceHistory": [
+        {
+          "at": "2026-09-15T16:08:24.122Z",
+          "prices": {
+            "inside": 520,
+            "oceanView": 555,
+            "balcony": 850,
+            "suite": 1240
+          }
+        },
+        {
+          "at": "2026-10-01T16:09:03.848Z",
+          "prices": {
+            "inside": 480,
+            "oceanView": 520,
+            "balcony": 850,
+            "suite": 1125
+          }
+        },
+        {
+          "at": "2026-10-12T00:26:24.408Z",
+          "prices": {
+            "inside": 599,
+            "oceanView": 679,
+            "balcony": 1049,
+            "suite": 1399
+          }
+        },
+        {
+          "at": "2026-10-21T10:07:25.404Z",
+          "prices": {
+            "inside": 599,
+            "oceanView": 699,
+            "balcony": 949,
+            "suite": 1324
+          }
+        },
+        {
+          "at": "2026-11-06T11:22:33.262Z",
+          "prices": {
+            "inside": 549,
+            "oceanView": 649,
+            "balcony": 879,
+            "suite": 1349
+          }
+        },
+        {
+          "at": "2026-11-29T05:11:15.127Z",
+          "prices": {
+            "inside": 699,
+            "suite": 1509
+          }
+        }
+      ],
+      "lastSeenAt": "2026-11-29T05:11:15.127Z"
     }
   ]
 }
