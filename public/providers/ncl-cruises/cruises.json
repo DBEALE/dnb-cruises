@@ -1,6 +1,6 @@
 {
   "success": true,
-  "count": 2637,
+  "count": 2639,
   "priceCount": 10423,
   "provider": {
     "id": "ncl-cruises",
@@ -9889,14 +9889,14 @@
       "destination": "Europe: Spain & Morocco",
       "destinationPort": "Lisbon",
       "arrivalDate": "2028-04-21",
-      "priceFrom": "1699",
+      "priceFrom": "1739",
       "currency": "USD",
       "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=STAR10BCNCADMOTCASACESCTLPALIS&voyageId=25732825&sailDate=2028-04-11&departureDate=2028-04-11&shipCode=STAR&guestCount=2&selectedStateroomMeta=INSIDE",
       "prices": {
-        "inside": "1699",
-        "oceanView": "1819",
-        "balcony": "2999",
-        "suite": "3349"
+        "inside": "1739",
+        "oceanView": "1839",
+        "balcony": "3059",
+        "suite": "3329"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
@@ -9905,9 +9905,9 @@
         "suite": "MINISUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -10195,25 +10195,22 @@
       "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
       "destinationPort": "Papeete (Tahiti), French Polynesia",
       "arrivalDate": "2027-06-17",
-      "priceFrom": "1899",
+      "priceFrom": "6319",
       "currency": "USD",
-      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARRAIBRBPPT&voyageId=25689446&sailDate=2027-06-09&departureDate=2027-06-09&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARRAIBRBPPT&voyageId=25689446&sailDate=2027-06-09&departureDate=2027-06-09&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=SUITE",
       "prices": {
-        "inside": "1899",
-        "oceanView": "2169",
-        "balcony": "3719",
+        "inside": null,
+        "oceanView": null,
+        "balcony": null,
         "suite": "6319"
       },
       "bookingCabinCodes": {
-        "inside": "INSIDE",
-        "oceanView": "OCEANVIEW",
-        "balcony": "BALCONY",
         "suite": "SUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -10229,14 +10226,47 @@
       "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
       "destinationPort": "Papeete (Tahiti), French Polynesia",
       "arrivalDate": "2027-09-30",
-      "priceFrom": "1759",
+      "priceFrom": "1859",
       "currency": "USD",
       "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTRARBRBMOZRAIPPT&voyageId=25689451&sailDate=2027-09-22&departureDate=2027-09-22&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
       "prices": {
-        "inside": "1759",
-        "oceanView": "2159",
-        "balcony": "3539",
-        "suite": "7149"
+        "inside": "1859",
+        "oceanView": null,
+        "balcony": "3579",
+        "suite": "6459"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "balcony": "BALCONY",
+        "suite": "SUITE"
+      },
+      "seaDays": 3,
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-09-12T16:07:28.973Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_SPIRIT8PPTMOZRARRAIBRBPPT_2028-11-10",
+      "shipName": "Norwegian Spirit",
+      "shipClass": "Spirit",
+      "shipLaunchYear": 1998,
+      "itinerary": "South Pacific: Rarotonga, Raiatea & Moorea",
+      "departureDate": "2028-11-10",
+      "duration": "8-day Cruise",
+      "departurePort": "Papeete (Tahiti), French Polynesia",
+      "departureRegion": "Australia & Pacific",
+      "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
+      "destinationPort": "Papeete (Tahiti), French Polynesia",
+      "arrivalDate": "2028-11-18",
+      "priceFrom": "1229",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARBRBRAIPPT&voyageId=27839772&sailDate=2028-11-10&departureDate=2028-11-10&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "1229",
+        "oceanView": "1629",
+        "balcony": "2549",
+        "suite": "6569"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
@@ -10245,9 +10275,9 @@
         "suite": "SUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
-      "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-12-18T01:11:27.643Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -16810,7 +16840,7 @@
       "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT19SINSUBDPSFREBUSADLKANMELBWTQDNSYD&voyageId=25343358&sailDate=2028-02-09&departureDate=2028-02-09&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
       "prices": {
         "inside": "3229",
-        "oceanView": "3779",
+        "oceanView": "4009",
         "balcony": "6029",
         "suite": "13379"
       },
@@ -16821,9 +16851,9 @@
         "suite": "SUITE"
       },
       "seaDays": 9,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -17790,7 +17820,7 @@
         "inside": "1599",
         "oceanView": "1949",
         "balcony": "3089",
-        "suite": "6429"
+        "suite": "4879"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
@@ -17799,9 +17829,9 @@
         "suite": "SUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -17939,37 +17969,6 @@
     },
     {
       "provider": "Norwegian Cruise Line",
-      "id": "ncl_SPIRIT4SYDHBASYD_2027-01-06",
-      "shipName": "Norwegian Spirit",
-      "shipClass": "Spirit",
-      "shipLaunchYear": 1998,
-      "itinerary": "Australia: Hobart",
-      "departureDate": "2027-01-06",
-      "duration": "4-day Cruise",
-      "departurePort": "Sydney",
-      "departureRegion": "Australia & Pacific",
-      "destination": "Australia: Hobart",
-      "destinationPort": "Sydney",
-      "arrivalDate": "2027-01-10",
-      "priceFrom": "2429",
-      "currency": "USD",
-      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT4SYDHBASYD&voyageId=23379119&sailDate=2027-01-06&departureDate=2027-01-06&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=SUITE",
-      "prices": {
-        "inside": null,
-        "oceanView": null,
-        "balcony": null,
-        "suite": "2429"
-      },
-      "bookingCabinCodes": {
-        "suite": "SUITE"
-      },
-      "seaDays": 2,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
-      "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
-    },
-    {
-      "provider": "Norwegian Cruise Line",
       "id": "ncl_SPIRIT4SYDHBASYD_2027-01-21",
       "shipName": "Norwegian Spirit",
       "shipClass": "Spirit",
@@ -17982,24 +17981,54 @@
       "destination": "Australia: Hobart",
       "destinationPort": "Sydney",
       "arrivalDate": "2027-01-25",
-      "priceFrom": "779",
+      "priceFrom": "",
       "currency": "USD",
       "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT4SYDHBASYD&voyageId=23379120&sailDate=2027-01-21&departureDate=2027-01-21&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
       "prices": {
-        "inside": "779",
-        "oceanView": "1079",
-        "balcony": "1529",
+        "inside": null,
+        "oceanView": null,
+        "balcony": null,
         "suite": null
+      },
+      "bookingCabinCodes": {},
+      "seaDays": 2,
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-09-12T16:07:28.973Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_SPIRIT4SYDHBASYD_2029-01-05",
+      "shipName": "Norwegian Spirit",
+      "shipClass": "Spirit",
+      "shipLaunchYear": 1998,
+      "itinerary": "Australia: Hobart",
+      "departureDate": "2029-01-05",
+      "duration": "4-day Cruise",
+      "departurePort": "Sydney",
+      "departureRegion": "Australia & Pacific",
+      "destination": "Australia: Hobart",
+      "destinationPort": "Sydney",
+      "arrivalDate": "2029-01-09",
+      "priceFrom": "689",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT4SYDHBASYD&voyageId=27839790&sailDate=2029-01-05&departureDate=2029-01-05&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "689",
+        "oceanView": "869",
+        "balcony": "1369",
+        "suite": "3879"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
         "oceanView": "OCEANVIEW",
-        "balcony": "BALCONY"
+        "balcony": "BALCONY",
+        "suite": "SUITE"
       },
       "seaDays": 2,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
-      "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-12-18T01:11:27.643Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -18158,7 +18187,7 @@
         "inside": "3049",
         "oceanView": "3669",
         "balcony": "5969",
-        "suite": "13969"
+        "suite": "12619"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
@@ -18167,9 +18196,9 @@
         "suite": "SUITE"
       },
       "seaDays": 11,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-12T16:07:28.973Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -69537,25 +69566,22 @@
       "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
       "destinationPort": "Papeete (Tahiti), French Polynesia",
       "arrivalDate": "2027-06-17",
-      "priceFrom": "1899",
+      "priceFrom": "6319",
       "currency": "USD",
-      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARRAIBRBPPT&voyageId=25689446&sailDate=2027-06-09&departureDate=2027-06-09&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARRAIBRBPPT&voyageId=25689446&sailDate=2027-06-09&departureDate=2027-06-09&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=SUITE",
       "prices": {
-        "inside": "1899",
-        "oceanView": "2169",
-        "balcony": "3719",
+        "inside": null,
+        "oceanView": null,
+        "balcony": null,
         "suite": "6319"
       },
       "bookingCabinCodes": {
-        "inside": "INSIDE",
-        "oceanView": "OCEANVIEW",
-        "balcony": "BALCONY",
         "suite": "SUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
       "firstSeenAt": "2026-09-17T12:12:07.229Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -69571,14 +69597,47 @@
       "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
       "destinationPort": "Papeete (Tahiti), French Polynesia",
       "arrivalDate": "2027-09-30",
-      "priceFrom": "1759",
+      "priceFrom": "1859",
       "currency": "USD",
       "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTRARBRBMOZRAIPPT&voyageId=25689451&sailDate=2027-09-22&departureDate=2027-09-22&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
       "prices": {
-        "inside": "1759",
-        "oceanView": "2159",
-        "balcony": "3539",
-        "suite": "7149"
+        "inside": "1859",
+        "oceanView": null,
+        "balcony": "3579",
+        "suite": "6459"
+      },
+      "bookingCabinCodes": {
+        "inside": "INSIDE",
+        "balcony": "BALCONY",
+        "suite": "SUITE"
+      },
+      "seaDays": 3,
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-09-17T12:12:07.229Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
+    },
+    {
+      "provider": "Norwegian Cruise Line",
+      "id": "ncl_SPIRIT8PPTRARBRBMOZRAIPPT_2028-11-10",
+      "shipName": "Norwegian Spirit",
+      "shipClass": "Spirit",
+      "shipLaunchYear": 1998,
+      "itinerary": "South Pacific: Rarotonga, Raiatea & Moorea",
+      "departureDate": "2028-11-10",
+      "duration": "8-day Cruise",
+      "departurePort": "Papeete (Tahiti), French Polynesia",
+      "departureRegion": "Australia & Pacific",
+      "destination": "South Pacific: Rarotonga, Raiatea & Moorea",
+      "destinationPort": "Papeete (Tahiti), French Polynesia",
+      "arrivalDate": "2028-11-18",
+      "priceFrom": "1229",
+      "currency": "USD",
+      "bookingUrl": "https://www.ncl.com/uk/en/booking/stateroom-offers/stateroom?itineraryCode=SPIRIT8PPTMOZRARBRBRAIPPT&voyageId=27839772&sailDate=2028-11-10&departureDate=2028-11-10&shipCode=SPIRIT&guestCount=2&selectedStateroomMeta=INSIDE",
+      "prices": {
+        "inside": "1229",
+        "oceanView": "1629",
+        "balcony": "2549",
+        "suite": "6569"
       },
       "bookingCabinCodes": {
         "inside": "INSIDE",
@@ -69587,9 +69646,9 @@
         "suite": "SUITE"
       },
       "seaDays": 3,
-      "priceCheckedAt": "2026-11-10T10:05:39.744Z",
-      "firstSeenAt": "2026-09-17T12:12:07.229Z",
-      "lastSeenAt": "2026-11-10T10:05:39.744Z"
+      "priceCheckedAt": "2026-12-18T01:11:27.643Z",
+      "firstSeenAt": "2026-12-18T01:11:27.643Z",
+      "lastSeenAt": "2026-12-18T01:11:27.643Z"
     },
     {
       "provider": "Norwegian Cruise Line",
@@ -89541,5 +89600,5 @@
       "lastSeenAt": "2026-12-06T09:46:57.868Z"
     }
   ],
-  "scrapedAt": "2026-12-17T02:09:41.052Z"
+  "scrapedAt": "2026-12-18T01:11:27.643Z"
 }
