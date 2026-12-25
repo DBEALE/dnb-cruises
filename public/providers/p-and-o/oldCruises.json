@@ -3,7 +3,7 @@
     "id": "p-and-o",
     "name": "P&O Cruises"
   },
-  "count": 198,
+  "count": 199,
   "cruises": [
     {
       "id": "pando-A627A",
@@ -90463,6 +90463,77 @@
           "prices": {
             "inside": 1599,
             "balcony": 1749
+          }
+        }
+      ]
+    },
+    {
+      "id": "pando-JBD",
+      "provider": "P&O Cruises",
+      "shipName": "Arcadia",
+      "shipClass": "Vista",
+      "shipLaunchYear": 2005,
+      "itinerary": "Los Angeles, USA → Honolulu, United States → Kona (Hawaii), United States → Cross International Date Line → Apia, Samoan Islands → Suva, Fiji → Lautoka, Fiji → Auckland, New Zealand → Bay of Islands, New Zealand → Sydney, Australia",
+      "departureDate": "2029-01-29",
+      "duration": "24 Nights",
+      "departurePort": "Los Angeles",
+      "departureRegion": "Americas",
+      "destination": "World-Cruise",
+      "destinationPort": "Sydney",
+      "seaDays": 15,
+      "priceFrom": "4179",
+      "currency": "GBP",
+      "prices": {
+        "inside": "4179",
+        "oceanView": "4499",
+        "balcony": "5449",
+        "suite": "7749"
+      },
+      "bookingUrl": "https://www.pocruises.com/find-a-cruise/JBD/JBD",
+      "arrivalDate": "2029-02-23",
+      "firstSeenAt": "2026-12-02T07:29:29.971Z",
+      "lastSeenAt": "2026-12-25T04:19:13.982Z",
+      "priceHistory": [
+        {
+          "at": "2026-12-02T07:29:29.971Z",
+          "prices": {
+            "inside": 3899,
+            "oceanView": 4199,
+            "balcony": 5099,
+            "suite": 7249
+          }
+        },
+        {
+          "at": "2026-12-09T14:07:32.889Z",
+          "prices": {
+            "inside": 3899,
+            "oceanView": 4199,
+            "balcony": 5099
+          }
+        },
+        {
+          "at": "2026-12-11T00:59:30.663Z",
+          "prices": {
+            "inside": 3899,
+            "oceanView": 4199
+          }
+        },
+        {
+          "at": "2026-12-11T17:31:47.449Z",
+          "prices": {
+            "inside": 3899,
+            "oceanView": 4199,
+            "balcony": 5099,
+            "suite": 7249
+          }
+        },
+        {
+          "at": "2026-12-18T20:16:37.707Z",
+          "prices": {
+            "inside": 4179,
+            "oceanView": 4499,
+            "balcony": 5449,
+            "suite": 7749
           }
         }
       ]
